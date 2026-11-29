@@ -1,70 +1,70 @@
-# Lluvias Guayaquil — 28/11/2026 22:12
+# Lluvias Guayaquil — 29/11/2026 08:42
 
-Lluvia prevista hasta el lunes 30 de noviembre: Norte 30 mm, Centro 28 mm, Sur 31 mm. Riesgo de anegamiento alto en Norte. Pleamares de hoy: 09:45 (4.11 m) y 22:25 (4.37 m). El Niño costero: Niño 1+2 en +5.7 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).
+Lluvia prevista hasta el martes 1 de diciembre: Norte 60 mm, Centro 56 mm, Sur 53 mm. Riesgo de anegamiento muy alto en Norte, Centro y Sur. Pleamares de hoy: 10:35 (4.01 m) y 23:15 (4.34 m). El Niño costero: Niño 1+2 en +5.7 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).
 
-## Hoy, sábado 28 de noviembre, hora por hora
-- **Norte:** Quedan 0.6 mm para el resto del día (total del día 5.7 mm). Lo más fuerte: entre 22:00 y 00:00, con 0.6 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-- **Centro:** Quedan 0.6 mm para el resto del día (total del día 5.2 mm). Lo más fuerte: entre 22:00 y 00:00, con 0.6 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-- **Sur:** Sin lluvia significativa para el resto del día (total del día 4.2 mm).
-
-| Hora | Marea (m) | Norte mm · aneg. | Centro mm · aneg. | Sur mm · aneg. |
-|---|---|---|---|---|
-| 00:00 (pasó) | 3.21 baja | 0.4 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
-| 01:00 (pasó) | 2.64 baja | 0.4 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
-| 02:00 (pasó) | 2.19 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 03:00 (pasó) | 1.63 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 04:00 (pasó) | 0.98 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 05:00 (pasó) | 0.85 bajamar | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 06:00 (pasó) | 1.65 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 07:00 (pasó) | 2.79 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 08:00 (pasó) | 3.57 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 09:00 (pasó) | 3.99 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 10:00 (pasó) | 4.09 pleamar | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 11:00 (pasó) | 3.70 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 12:00 (pasó) | 2.99 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 13:00 (pasó) | 2.37 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 14:00 (pasó) | 1.96 baja | 0.3 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 15:00 (pasó) | 1.54 baja | 0.3 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 16:00 (pasó) | 0.94 baja | 0.3 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 17:00 (pasó) | 0.57 bajamar | 0.8 · Bajo | 0.7 · Bajo | 0.6 · Bajo |
-| 18:00 (pasó) | 1.09 sube | 0.8 · Bajo | 0.7 · Bajo | 0.6 · Bajo |
-| 19:00 (pasó) | 2.30 sube | 0.8 · Bajo | 0.7 · Bajo | 0.6 · Bajo |
-| 20:00 (pasó) | 3.33 sube | 0.5 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
-| 21:00 (pasó) | 3.96 sube | 0.5 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
-| 22:00 (ahora) | 4.33 pleamar | 0.5 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
-| 23:00 | 4.28 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-
-## Mañana, domingo 29 de noviembre, hora por hora
-- **Norte:** Total del día: 10.3 mm. Lo más fuerte: entre 17:00 y 20:00, con 3.5 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe.
-- **Centro:** Total del día: 11.0 mm. Lo más fuerte: entre 17:00 y 20:00, con 3.7 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe.
-- **Sur:** Total del día: 11.7 mm. Lo más fuerte: entre 20:00 y 23:00, con 3.7 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
+## Hoy, domingo 29 de noviembre, hora por hora
+- **Norte:** Quedan 12.1 mm para el resto del día (total del día 13.4 mm). Lo más fuerte: entre 20:00 y 23:00, con 4.9 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento. Horas con riesgo de anegamiento: 23:00 (alto).
+- **Centro:** Quedan 13.2 mm para el resto del día (total del día 14.6 mm). Lo más fuerte: entre 20:00 y 23:00, con 5.3 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento. Horas con riesgo de anegamiento: 22:00–00:00 (moderado).
+- **Sur:** Quedan 12.9 mm para el resto del día (total del día 14.4 mm). Lo más fuerte: entre 20:00 y 23:00, con 5.0 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento. Horas con riesgo de anegamiento: 22:00–00:00 (alto).
 
 | Hora | Marea (m) | Norte mm · aneg. | Centro mm · aneg. | Sur mm · aneg. |
 |---|---|---|---|---|
-| 00:00 | 3.74 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 01:00 | 3.08 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 02:00 | 2.54 baja | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
-| 03:00 | 2.07 baja | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
-| 04:00 | 1.48 baja | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
-| 05:00 | 0.90 bajamar | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
-| 06:00 | 0.92 sube | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
-| 07:00 | 1.79 sube | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
-| 08:00 | 2.85 sube | 0.0 · Bajo | 0.0 · Bajo | 0.1 · Bajo |
-| 09:00 | 3.55 sube | 0.0 · Bajo | 0.0 · Bajo | 0.1 · Bajo |
-| 10:00 | 3.93 sube | 0.0 · Bajo | 0.0 · Bajo | 0.1 · Bajo |
-| 11:00 | 3.97 pleamar | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 12:00 | 3.54 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 13:00 | 2.87 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 14:00 | 2.30 baja | 0.5 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
-| 15:00 | 1.87 baja | 0.5 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
-| 16:00 | 1.41 baja | 0.5 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
-| 17:00 | 0.84 baja | 1.2 · Bajo | 1.2 · Bajo | 1.2 · Bajo |
-| 18:00 | 0.63 bajamar | 1.2 · Bajo | 1.2 · Bajo | 1.2 · Bajo |
-| 19:00 | 1.30 sube | 1.2 · Bajo | 1.2 · Bajo | 1.2 · Bajo |
-| 20:00 | 2.48 sube | 1.1 · Bajo | 1.1 · Bajo | 1.2 · Bajo |
-| 21:00 | 3.41 sube | 1.1 · Bajo | 1.1 · Bajo | 1.2 · Bajo |
-| 22:00 | 4.00 sube | 1.1 · Bajo | 1.1 · Bajo | 1.2 · Bajo |
-| 23:00 | 4.33 pleamar | 1.0 · Bajo | 1.1 · Bajo | 1.2 · Bajo |
+| 00:00 (pasó) | 3.74 baja | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
+| 01:00 (pasó) | 3.08 baja | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
+| 02:00 (pasó) | 2.54 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 03:00 (pasó) | 2.07 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 04:00 (pasó) | 1.48 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 05:00 (pasó) | 0.90 bajamar | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
+| 06:00 (pasó) | 0.92 sube | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
+| 07:00 (pasó) | 1.79 sube | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
+| 08:00 (ahora) | 2.85 sube | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
+| 09:00 | 3.55 sube | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
+| 10:00 | 3.93 sube | 0.1 · Bajo | 0.1 · Bajo | 0.2 · Bajo |
+| 11:00 | 3.97 pleamar | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 12:00 | 3.54 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 13:00 | 2.87 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 14:00 | 2.30 baja | 0.6 · Bajo | 0.7 · Bajo | 0.6 · Bajo |
+| 15:00 | 1.87 baja | 0.6 · Bajo | 0.7 · Bajo | 0.6 · Bajo |
+| 16:00 | 1.41 baja | 0.6 · Bajo | 0.7 · Bajo | 0.6 · Bajo |
+| 17:00 | 0.84 baja | 1.0 · Bajo | 1.1 · Bajo | 1.1 · Bajo |
+| 18:00 | 0.63 bajamar | 1.0 · Bajo | 1.1 · Bajo | 1.1 · Bajo |
+| 19:00 | 1.30 sube | 1.0 · Bajo | 1.1 · Bajo | 1.1 · Bajo |
+| 20:00 | 2.48 sube | 1.6 · Bajo | 1.8 · Bajo | 1.7 · Bajo |
+| 21:00 | 3.41 sube | 1.6 · Bajo | 1.8 · Bajo | 1.7 · Bajo |
+| 22:00 | 4.00 sube | 1.6 · Bajo | 1.8 · Moderado | 1.7 · Alto |
+| 23:00 | 4.33 pleamar | 1.6 · Alto | 1.6 · Moderado | 1.6 · Alto |
+
+## Mañana, lunes 30 de noviembre, hora por hora
+- **Norte:** Total del día: 27.8 mm. Lo más fuerte: entre 05:00 y 08:00, con 9.3 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 00:00 (muy alto), 01:00 (alto), 02:00–09:00 (moderado).
+- **Centro:** Total del día: 25.1 mm. Lo más fuerte: entre 02:00 y 05:00, con 7.9 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 00:00 (moderado), 01:00 (alto), 02:00–08:00 (moderado).
+- **Sur:** Total del día: 24.1 mm. Lo más fuerte: entre 05:00 y 08:00, con 7.7 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 00:00–02:00 (alto), 02:00–09:00 (moderado).
+
+| Hora | Marea (m) | Norte mm · aneg. | Centro mm · aneg. | Sur mm · aneg. |
+|---|---|---|---|---|
+| 00:00 | 4.19 baja | 1.6 · Muy alto | 1.6 · Moderado | 1.6 · Alto |
+| 01:00 | 3.64 baja | 1.6 · Alto | 1.6 · Alto | 1.6 · Alto |
+| 02:00 | 3.00 baja | 2.9 · Moderado | 2.6 · Moderado | 2.6 · Moderado |
+| 03:00 | 2.45 baja | 2.9 · Moderado | 2.6 · Moderado | 2.6 · Moderado |
+| 04:00 | 1.93 baja | 2.9 · Moderado | 2.6 · Moderado | 2.6 · Moderado |
+| 05:00 | 1.33 baja | 3.1 · Moderado | 2.6 · Moderado | 2.6 · Moderado |
+| 06:00 | 0.83 bajamar | 3.1 · Moderado | 2.6 · Moderado | 2.6 · Moderado |
+| 07:00 | 0.97 sube | 3.1 · Moderado | 2.6 · Moderado | 2.6 · Moderado |
+| 08:00 | 1.85 sube | 0.7 · Moderado | 0.5 · Bajo | 0.5 · Moderado |
+| 09:00 | 2.83 sube | 0.7 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
+| 10:00 | 3.49 sube | 0.7 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
+| 11:00 | 3.88 sube | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 12:00 | 3.90 pleamar | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 13:00 | 3.47 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 14:00 | 2.84 baja | 0.3 · Bajo | 0.3 · Bajo | 0.3 · Bajo |
+| 15:00 | 2.28 baja | 0.3 · Bajo | 0.3 · Bajo | 0.3 · Bajo |
+| 16:00 | 1.80 baja | 0.3 · Bajo | 0.3 · Bajo | 0.3 · Bajo |
+| 17:00 | 1.30 baja | 0.6 · Bajo | 0.6 · Bajo | 0.4 · Bajo |
+| 18:00 | 0.79 baja | 0.6 · Bajo | 0.6 · Bajo | 0.4 · Bajo |
+| 19:00 | 0.72 bajamar | 0.6 · Bajo | 0.6 · Bajo | 0.4 · Bajo |
+| 20:00 | 1.46 sube | 0.3 · Bajo | 0.3 · Bajo | 0.3 · Bajo |
+| 21:00 | 2.57 sube | 0.3 · Bajo | 0.3 · Bajo | 0.3 · Bajo |
+| 22:00 | 3.44 sube | 0.3 · Bajo | 0.3 · Bajo | 0.3 · Bajo |
+| 23:00 | 4.03 sube | 0.4 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
 
 ## Corrección con pluviómetros
 Pronóstico corregido con 1 boletín(es) del INAMHI: en esos días la lluvia medida fue 20 % de lo que estimaron los modelos. El pronóstico final es un promedio entre los modelos y lo medido (lo medido pesa 33 %), así que las cantidades de los modelos se multiplican por 0.73 (-27 %).
@@ -76,53 +76,53 @@ Del 28/10 07:00 al 29/10 07:00: el mayor acumulado fue 7.1 mm en Estación Bombe
 - Sur: medido 0.0 mm promedio (máx. 0.0 en La Pradera); modelos – mm
 
 ## Mareas (INOCAR)
-- Pleamar sábado 28 de noviembre 09:45: 4.11 m (normal)
-- Pleamar sábado 28 de noviembre 22:25: 4.37 m (normal)
 - Pleamar domingo 29 de noviembre 10:35: 4.01 m (normal)
 - Pleamar domingo 29 de noviembre 23:15: 4.34 m (normal)
 - Pleamar lunes 30 de noviembre 11:35: 3.95 m (normal)
+- Pleamar martes 1 de diciembre 00:10: 4.33 m (normal)
+- Pleamar martes 1 de diciembre 12:35: 3.93 m (normal)
 
 ## Norte
-30.4 mm esperados en total hasta el lunes 30 de noviembre. El día más lluvioso sería el lunes 30 de noviembre: 19.5 mm (lluvia moderada, probabilidad de lluvia 98%). Riesgo de anegamiento alto en Los Vergeles / Orquídeas y Pascuales; moderado en Alborada, Bastión Popular, Flor de Bastión, Monte Sinaí, Mucho Lote, Samanes / Guayacanes, Sauces y Urdesa / Kennedy.
+60.1 mm esperados en total hasta el martes 1 de diciembre. El día más lluvioso sería el lunes 30 de noviembre: 27.8 mm (lluvia fuerte, probabilidad de lluvia 94%). Riesgo de anegamiento muy alto en Los Vergeles / Orquídeas y Pascuales; alto en Alborada, Bastión Popular, Flor de Bastión, Mapasingue, Monte Sinaí, Mucho Lote, Prosperina, Samanes / Guayacanes, Sauces y Urdesa / Kennedy.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| sábado 28 de noviembre | 0.6 | 23% | 0% | 0.4 | Bajo |
-| domingo 29 de noviembre | 10.3 | 96% | 48% | 9.2 | Bajo |
-| lunes 30 de noviembre | 19.5 | 98% | 58% | 11.7 | Alto |
-| martes 1 de diciembre | 20.6 | 100% | 60% | 19.5 | Muy alto |
-| miércoles 2 de diciembre | 18.4 | 88% | 52% | 12.6 | Alto |
-| jueves 3 de diciembre | 13.3 | 90% | 56% | 2.9 | Bajo |
-| viernes 4 de diciembre | 20.6 | 98% | 65% | 8.4 | Alto |
-| sábado 5 de diciembre | 27.3 | 96% | 65% | 10.6 | Alto |
+| domingo 29 de noviembre | 12.1 | 94% | 54% | 14.0 | Alto |
+| lunes 30 de noviembre | 27.8 | 94% | 75% | 18.6 | Muy alto |
+| martes 1 de diciembre | 20.2 | 94% | 63% | 6.2 | Alto |
+| miércoles 2 de diciembre | 16.0 | 92% | 52% | 4.5 | Alto |
+| jueves 3 de diciembre | 16.1 | 100% | 69% | 5.3 | Alto |
+| viernes 4 de diciembre | 25.2 | 96% | 69% | 10.2 | Alto |
+| sábado 5 de diciembre | 26.7 | 94% | 56% | 10.2 | Alto |
+| domingo 6 de diciembre | 17.9 | 90% | 56% | 0.4 | Alto |
 
 ## Centro
-28.4 mm esperados en total hasta el lunes 30 de noviembre. El día más lluvioso sería el lunes 30 de noviembre: 16.8 mm (lluvia moderada, probabilidad de lluvia 98%). Riesgo de anegamiento moderado en Batallón del Suburbio, Cristo del Consuelo y Suburbio Oeste (calle 29).
+56.3 mm esperados en total hasta el martes 1 de diciembre. El día más lluvioso sería el lunes 30 de noviembre: 25.1 mm (lluvia fuerte, probabilidad de lluvia 94%). Riesgo de anegamiento muy alto en Batallón del Suburbio, Cristo del Consuelo y Suburbio Oeste (calle 29); alto en Barrio Garay; moderado en Av. Quito y Av. Machala y Malecón / calle Panamá.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| sábado 28 de noviembre | 0.6 | 23% | 0% | 0.4 | Bajo |
-| domingo 29 de noviembre | 11.0 | 96% | 58% | 8.2 | Bajo |
-| lunes 30 de noviembre | 16.8 | 98% | 50% | 6.8 | Moderado |
-| martes 1 de diciembre | 18.4 | 92% | 56% | 23.8 | Muy alto |
-| miércoles 2 de diciembre | 15.8 | 88% | 44% | 6.5 | Alto |
-| jueves 3 de diciembre | 12.2 | 90% | 48% | 20.2 | Muy alto |
-| viernes 4 de diciembre | 20.3 | 98% | 63% | 5.4 | Alto |
-| sábado 5 de diciembre | 24.6 | 96% | 63% | 16.1 | Muy alto |
+| domingo 29 de noviembre | 13.2 | 94% | 62% | 7.7 | Moderado |
+| lunes 30 de noviembre | 25.1 | 94% | 73% | 8.6 | Alto |
+| martes 1 de diciembre | 18.0 | 96% | 52% | 16.9 | Muy alto |
+| miércoles 2 de diciembre | 13.9 | 90% | 50% | 3.9 | Alto |
+| jueves 3 de diciembre | 15.4 | 100% | 65% | 3.9 | Moderado |
+| viernes 4 de diciembre | 24.2 | 96% | 71% | 12.9 | Alto |
+| sábado 5 de diciembre | 27.4 | 96% | 58% | 12.9 | Alto |
+| domingo 6 de diciembre | 20.0 | 87% | 46% | 0.1 | Alto |
 
 ## Sur
-30.7 mm esperados en total hasta el lunes 30 de noviembre. El día más lluvioso sería el lunes 30 de noviembre: 18.5 mm (lluvia moderada, probabilidad de lluvia 100%). Riesgo de anegamiento moderado en Fertisa, Guasmo Central, Guasmo Norte, Guasmo Sur, Isla Trinitaria y Unión de Bananeros.
+53.3 mm esperados en total hasta el martes 1 de diciembre. El día más lluvioso sería el lunes 30 de noviembre: 24.1 mm (lluvia moderada, probabilidad de lluvia 98%). Riesgo de anegamiento muy alto en Fertisa y Isla Trinitaria; alto en Guasmo Central, Guasmo Norte, Guasmo Sur, Los Esteros y Unión de Bananeros; moderado en Barrio Centenario, La Floresta y La Pradera.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| sábado 28 de noviembre | 0.5 | 21% | 0% | 0.4 | Bajo |
-| domingo 29 de noviembre | 11.7 | 96% | 60% | 8.2 | Bajo |
-| lunes 30 de noviembre | 18.5 | 100% | 58% | 6.8 | Moderado |
-| martes 1 de diciembre | 16.7 | 92% | 58% | 23.8 | Muy alto |
-| miércoles 2 de diciembre | 14.5 | 92% | 42% | 6.5 | Alto |
-| jueves 3 de diciembre | 11.6 | 96% | 48% | 20.2 | Muy alto |
-| viernes 4 de diciembre | 20.9 | 98% | 65% | 5.4 | Alto |
-| sábado 5 de diciembre | 23.9 | 96% | 65% | 16.1 | Muy alto |
+| domingo 29 de noviembre | 12.9 | 96% | 56% | 7.7 | Alto |
+| lunes 30 de noviembre | 24.1 | 98% | 71% | 8.6 | Alto |
+| martes 1 de diciembre | 16.3 | 98% | 46% | 16.9 | Muy alto |
+| miércoles 2 de diciembre | 14.2 | 94% | 52% | 3.9 | Alto |
+| jueves 3 de diciembre | 13.6 | 100% | 58% | 3.9 | Moderado |
+| viernes 4 de diciembre | 22.9 | 94% | 67% | 12.9 | Alto |
+| sábado 5 de diciembre | 27.3 | 92% | 54% | 12.9 | Alto |
+| domingo 6 de diciembre | 19.3 | 88% | 44% | 0.1 | Alto |
 
 ## El Niño
 - Estado NOAA: El Niño Advisory
