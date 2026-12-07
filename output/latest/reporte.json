@@ -1,7 +1,7 @@
 {
  "meta": {
-  "emitido_iso": "2026-12-07T10:47-05:00",
-  "emitido_texto": "07/12/2026 10:47",
+  "emitido_iso": "2026-12-07T11:03-05:00",
+  "emitido_texto": "07/12/2026 11:03",
   "ventana_texto": "De hoy, lunes 7 de diciembre, al miércoles 9 de diciembre",
   "miembros_total": 52,
   "modelos_ok": [
@@ -21,7 +21,7 @@
  "hoy": {
   "fecha": "2026-12-07",
   "etiqueta": "lunes 7 de diciembre",
-  "ahora": "10:00",
+  "ahora": "11:00",
   "horas": [
    {
     "hora": "00:00",
@@ -335,8 +335,8 @@
    },
    {
     "hora": "10:00",
-    "pasada": false,
-    "actual": true,
+    "pasada": true,
+    "actual": false,
     "marea_m": 1.94,
     "marea_estado": "baja",
     "marea_clase": 0,
@@ -367,7 +367,7 @@
    {
     "hora": "11:00",
     "pasada": false,
-    "actual": false,
+    "actual": true,
     "marea_m": 1.34,
     "marea_estado": "baja",
     "marea_clase": 0,
@@ -777,7 +777,7 @@
  "manana": {
   "fecha": "2026-12-08",
   "etiqueta": "martes 8 de diciembre",
-  "ahora": "10:00",
+  "ahora": "11:00",
   "horas": [
    {
     "hora": "00:00",
@@ -1536,7 +1536,7 @@
   "publicado": "Thu, 29 Oct 2026 18:34:11 GMT",
   "inicio": "2026-10-28T07:00",
   "fin": "2026-10-29T07:00",
-  "horas_desde_fin": 939,
+  "horas_desde_fin": 940,
   "comparable": false,
   "estaciones": [
    {
@@ -2005,13 +2005,13 @@
   "norte": {
    "nombre": "Norte",
    "sectores": "Urdesa, Kennedy, Alborada, Sauces, Samanes, Guayacanes, Mapasingue, Prosperina, Bastión Popular, Flor de Bastión, Pascuales, Monte Sinaí",
-   "antecedente_72h_mm": 49.9,
+   "antecedente_72h_mm": 49.8,
    "dias": [
     {
      "fecha": "2026-12-07",
      "etiqueta": "lunes 7 de diciembre",
      "parcial": true,
-     "horas_ventana": 14,
+     "horas_ventana": 13,
      "lluvia_mm": 3.8,
      "categoria": "Lluvia ligera",
      "rango_modelos": [
@@ -2425,13 +2425,13 @@
   "centro": {
    "nombre": "Centro",
    "sectores": "Centro histórico, Las Peñas, Malecón, Barrio Garay, Suburbio Oeste, Cristo del Consuelo, Batallón del Suburbio",
-   "antecedente_72h_mm": 83.3,
+   "antecedente_72h_mm": 83.1,
    "dias": [
     {
      "fecha": "2026-12-07",
      "etiqueta": "lunes 7 de diciembre",
      "parcial": true,
-     "horas_ventana": 14,
+     "horas_ventana": 13,
      "lluvia_mm": 3.4,
      "categoria": "Lluvia ligera",
      "rango_modelos": [
@@ -2819,23 +2819,23 @@
   "sur": {
    "nombre": "Sur",
    "sectores": "Centenario, Cuba, La Pradera, La Floresta, Los Esteros, Guasmo, Fertisa, Isla Trinitaria, Unión de Bananeros, Puerto Marítimo",
-   "antecedente_72h_mm": 83.3,
+   "antecedente_72h_mm": 83.1,
    "dias": [
     {
      "fecha": "2026-12-07",
      "etiqueta": "lunes 7 de diciembre",
      "parcial": true,
-     "horas_ventana": 14,
+     "horas_ventana": 13,
      "lluvia_mm": 2.7,
      "categoria": "Lluvia ligera",
      "rango_modelos": [
       0.3,
-      5.2
+      5.1
      ],
      "por_fuente": {
       "ncep_aigfs025": 0.3,
       "ens:gfs025": 1.9,
-      "ens:gem_global": 5.2
+      "ens:gem_global": 5.1
      },
      "p10_p50_p90": [
       0.0,
@@ -5207,7 +5207,7 @@
    "dias": [
     {
      "fecha": "2026-12-07",
-     "lluvia_mm": 2.2,
+     "lluvia_mm": 2.1,
      "intensidad_mmh": 0.1,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 0/4, susceptibilidad 3/3",

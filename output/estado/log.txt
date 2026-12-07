@@ -16,7 +16,7 @@
 [ok] Marea INOCAR: 07/12 05:55 4.32 m, 07/12 18:35 4.45 m, 08/12 06:35 4.29 m, 08/12 19:15 4.45 m
 [ok] Boletín INAMHI 204-2026: 25 estaciones, 2026-10-28T07:00 a 2026-10-29T07:00
 [ok] Corrección con pluviómetros: {'boletines': 1, 'ciudad': {'razon': 0.2, 'n': 1, 'peso_medido': 0.33, 'factor': 0.733}, 'zonas': {'norte': {'razon': 0.2, 'n': 1, 'peso_medido': 0.33, 'factor': 0.733, 'fuente': 'zona'}, 'centro': {'razon': 0.2, 'n': 1, 'peso_medido': 0.33, 'factor': 0.733, 'fuente': 'zona'}, 'sur': {'razon': 0.2, 'n': 1, 'peso_medido': 0.33, 'factor': 0.733, 'fuente': 'zona'}}}
-# Lluvias Guayaquil — 07/12/2026 10:47
+# Lluvias Guayaquil — 07/12/2026 11:03
 
 Lluvia prevista hasta el miércoles 9 de diciembre: Norte 38 mm, Centro 37 mm, Sur 33 mm. Riesgo de anegamiento alto en Norte, Centro y Sur. Pleamares de hoy: 05:55 (4.32 m) y 18:35 (4.45 m). El Niño costero: Niño 1+2 en +6.4 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).
 
@@ -37,8 +37,8 @@ Lluvia prevista hasta el miércoles 9 de diciembre: Norte 38 mm, Centro 37 mm, S
 | 07:00 (pasó) | 4.06 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
 | 08:00 (pasó) | 3.42 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
 | 09:00 (pasó) | 2.61 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 10:00 (ahora) | 1.94 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 11:00 | 1.34 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
+| 10:00 (pasó) | 1.94 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
+| 11:00 (ahora) | 1.34 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
 | 12:00 | 0.67 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
 | 13:00 | 0.37 bajamar | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
 | 14:00 | 0.90 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |

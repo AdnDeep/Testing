@@ -1,4 +1,4 @@
-# Lluvias Guayaquil — 07/12/2026 10:47
+# Lluvias Guayaquil — 07/12/2026 11:03
 
 Lluvia prevista hasta el miércoles 9 de diciembre: Norte 38 mm, Centro 37 mm, Sur 33 mm. Riesgo de anegamiento alto en Norte, Centro y Sur. Pleamares de hoy: 05:55 (4.32 m) y 18:35 (4.45 m). El Niño costero: Niño 1+2 en +6.4 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).
 
@@ -19,8 +19,8 @@ Lluvia prevista hasta el miércoles 9 de diciembre: Norte 38 mm, Centro 37 mm, S
 | 07:00 (pasó) | 4.06 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
 | 08:00 (pasó) | 3.42 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
 | 09:00 (pasó) | 2.61 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 10:00 (ahora) | 1.94 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 11:00 | 1.34 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
+| 10:00 (pasó) | 1.94 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
+| 11:00 (ahora) | 1.34 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
 | 12:00 | 0.67 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
 | 13:00 | 0.37 bajamar | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
 | 14:00 | 0.90 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
