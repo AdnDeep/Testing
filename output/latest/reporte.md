@@ -1,70 +1,70 @@
-# Lluvias Guayaquil — 07/12/2026 11:03
+# Lluvias Guayaquil — 08/12/2026 00:22
 
-Lluvia prevista hasta el miércoles 9 de diciembre: Norte 38 mm, Centro 37 mm, Sur 33 mm. Riesgo de anegamiento alto en Norte, Centro y Sur. Pleamares de hoy: 05:55 (4.32 m) y 18:35 (4.45 m). El Niño costero: Niño 1+2 en +6.4 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).
+Lluvia prevista hasta el jueves 10 de diciembre: Norte 52 mm, Centro 48 mm, Sur 46 mm. Riesgo de anegamiento alto en Norte, Centro y Sur. Pleamares de hoy: 06:35 (4.29 m) y 19:15 (4.45 m). El Niño costero: Niño 1+2 en +6.4 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).
 
-## Hoy, lunes 7 de diciembre, hora por hora
-- **Norte:** Quedan 3.8 mm para el resto del día (total del día 6.3 mm). Lo más fuerte: entre 20:00 y 23:00, con 1.9 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-- **Centro:** Quedan 3.4 mm para el resto del día (total del día 6.2 mm). Lo más fuerte: entre 20:00 y 23:00, con 1.7 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-- **Sur:** Quedan 2.7 mm para el resto del día (total del día 5.1 mm). Lo más fuerte: entre 20:00 y 23:00, con 1.3 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-
-| Hora | Marea (m) | Norte mm · aneg. | Centro mm · aneg. | Sur mm · aneg. |
-|---|---|---|---|---|
-| 00:00 (pasó) | 0.81 bajamar | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 01:00 (pasó) | 0.87 sube | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 02:00 (pasó) | 1.64 sube | 0.4 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 03:00 (pasó) | 2.65 sube | 0.4 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 04:00 (pasó) | 3.55 sube | 0.4 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 05:00 (pasó) | 4.15 sube | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 06:00 (pasó) | 4.32 pleamar | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 07:00 (pasó) | 4.06 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 08:00 (pasó) | 3.42 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 09:00 (pasó) | 2.61 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 10:00 (pasó) | 1.94 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 11:00 (ahora) | 1.34 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 12:00 | 0.67 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 13:00 | 0.37 bajamar | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 14:00 | 0.90 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 15:00 | 1.95 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 16:00 | 3.00 sube | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
-| 17:00 | 3.85 sube | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 18:00 | 4.36 sube | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 19:00 | 4.41 pleamar | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 20:00 | 4.00 baja | 0.6 · Bajo | 0.6 · Bajo | 0.4 · Bajo |
-| 21:00 | 3.24 baja | 0.6 · Bajo | 0.6 · Bajo | 0.4 · Bajo |
-| 22:00 | 2.46 baja | 0.6 · Bajo | 0.6 · Bajo | 0.4 · Bajo |
-| 23:00 | 1.85 baja | 0.3 · Bajo | 0.2 · Bajo | 0.3 · Bajo |
-
-## Mañana, martes 8 de diciembre, hora por hora
-- **Norte:** Total del día: 10.6 mm. Lo más fuerte: entre 17:00 y 20:00, con 3.2 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-- **Centro:** Total del día: 10.0 mm. Lo más fuerte: entre 17:00 y 20:00, con 3.0 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-- **Sur:** Total del día: 8.8 mm. Lo más fuerte: entre 17:00 y 20:00, con 2.5 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
+## Hoy, martes 8 de diciembre, hora por hora
+- **Norte:** Quedan 9.5 mm para el resto del día (total del día 9.5 mm). Lo más fuerte: entre 17:00 y 20:00, con 2.8 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
+- **Centro:** Quedan 8.4 mm para el resto del día (total del día 8.4 mm). Lo más fuerte: entre 17:00 y 20:00, con 2.5 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
+- **Sur:** Quedan 6.9 mm para el resto del día (total del día 6.9 mm). Lo más fuerte: entre 17:00 y 20:00, con 2.0 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
 
 | Hora | Marea (m) | Norte mm · aneg. | Centro mm · aneg. | Sur mm · aneg. |
 |---|---|---|---|---|
-| 00:00 | 1.22 baja | 0.3 · Bajo | 0.2 · Bajo | 0.3 · Bajo |
-| 01:00 | 0.76 bajamar | 0.3 · Bajo | 0.2 · Bajo | 0.3 · Bajo |
-| 02:00 | 0.98 sube | 0.3 · Bajo | 0.2 · Bajo | 0.3 · Bajo |
-| 03:00 | 1.86 sube | 0.3 · Bajo | 0.2 · Bajo | 0.3 · Bajo |
-| 04:00 | 2.87 sube | 0.3 · Bajo | 0.2 · Bajo | 0.3 · Bajo |
-| 05:00 | 3.70 sube | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 06:00 | 4.20 sube | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 07:00 | 4.26 pleamar | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 08:00 | 3.89 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 09:00 | 3.18 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 10:00 | 2.40 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 11:00 | 1.78 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 12:00 | 1.20 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 13:00 | 0.58 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 14:00 | 0.49 bajamar | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 15:00 | 1.22 sube | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 16:00 | 2.30 sube | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 17:00 | 3.30 sube | 1.1 · Bajo | 1.0 · Bajo | 0.8 · Bajo |
-| 18:00 | 4.06 sube | 1.1 · Bajo | 1.0 · Bajo | 0.8 · Bajo |
-| 19:00 | 4.43 pleamar | 1.1 · Bajo | 1.0 · Bajo | 0.8 · Bajo |
-| 20:00 | 4.33 baja | 0.9 · Bajo | 0.9 · Bajo | 0.7 · Bajo |
-| 21:00 | 3.79 baja | 0.9 · Bajo | 0.9 · Bajo | 0.7 · Bajo |
-| 22:00 | 2.99 baja | 0.9 · Bajo | 0.9 · Bajo | 0.7 · Bajo |
-| 23:00 | 2.26 baja | 0.6 · Bajo | 0.6 · Bajo | 0.5 · Bajo |
+| 00:00 (ahora) | 1.22 baja | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
+| 01:00 | 0.76 bajamar | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
+| 02:00 | 0.98 sube | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+| 03:00 | 1.86 sube | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+| 04:00 | 2.87 sube | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+| 05:00 | 3.70 sube | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+| 06:00 | 4.20 sube | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+| 07:00 | 4.26 pleamar | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+| 08:00 | 3.89 baja | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
+| 09:00 | 3.18 baja | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
+| 10:00 | 2.40 baja | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
+| 11:00 | 1.78 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
+| 12:00 | 1.20 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
+| 13:00 | 0.58 baja | 0.0 · Bajo | 0.0 · Bajo | 0.0 · Bajo |
+| 14:00 | 0.49 bajamar | 0.3 · Bajo | 0.3 · Bajo | 0.2 · Bajo |
+| 15:00 | 1.22 sube | 0.3 · Bajo | 0.3 · Bajo | 0.2 · Bajo |
+| 16:00 | 2.30 sube | 0.3 · Bajo | 0.3 · Bajo | 0.2 · Bajo |
+| 17:00 | 3.30 sube | 0.9 · Bajo | 0.8 · Bajo | 0.7 · Bajo |
+| 18:00 | 4.06 sube | 0.9 · Bajo | 0.8 · Bajo | 0.7 · Bajo |
+| 19:00 | 4.43 pleamar | 0.9 · Bajo | 0.8 · Bajo | 0.7 · Bajo |
+| 20:00 | 4.33 baja | 0.6 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
+| 21:00 | 3.79 baja | 0.6 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
+| 22:00 | 2.99 baja | 0.6 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
+| 23:00 | 2.26 baja | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+
+## Mañana, miércoles 9 de diciembre, hora por hora
+- **Norte:** Total del día: 21.9 mm. Lo más fuerte: entre 20:00 y 23:00, con 4.9 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
+- **Centro:** Total del día: 21.8 mm. Lo más fuerte: entre 20:00 y 23:00, con 5.1 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento. Horas con riesgo de anegamiento: 19:00–23:00 (moderado).
+- **Sur:** Total del día: 20.3 mm. Lo más fuerte: entre 20:00 y 23:00, con 4.8 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento. Horas con riesgo de anegamiento: 21:00 (moderado), 22:00 (alto).
+
+| Hora | Marea (m) | Norte mm · aneg. | Centro mm · aneg. | Sur mm · aneg. |
+|---|---|---|---|---|
+| 00:00 | 1.67 baja | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+| 01:00 | 1.08 baja | 0.4 · Bajo | 0.4 · Bajo | 0.3 · Bajo |
+| 02:00 | 0.77 bajamar | 0.7 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 03:00 | 1.21 sube | 0.7 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 04:00 | 2.18 sube | 0.7 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 05:00 | 3.15 sube | 0.6 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
+| 06:00 | 3.88 sube | 0.6 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
+| 07:00 | 4.24 pleamar | 0.6 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
+| 08:00 | 4.13 baja | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 09:00 | 3.62 baja | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 10:00 | 2.87 baja | 0.5 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 11:00 | 2.13 baja | 0.5 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
+| 12:00 | 1.57 baja | 0.5 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
+| 13:00 | 1.02 baja | 0.5 · Bajo | 0.5 · Bajo | 0.5 · Bajo |
+| 14:00 | 0.55 bajamar | 1.1 · Bajo | 1.3 · Bajo | 1.2 · Bajo |
+| 15:00 | 0.73 sube | 1.1 · Bajo | 1.3 · Bajo | 1.2 · Bajo |
+| 16:00 | 1.64 sube | 1.1 · Bajo | 1.3 · Bajo | 1.2 · Bajo |
+| 17:00 | 2.72 sube | 1.5 · Bajo | 1.6 · Bajo | 1.5 · Bajo |
+| 18:00 | 3.61 sube | 1.5 · Bajo | 1.6 · Bajo | 1.5 · Bajo |
+| 19:00 | 4.23 sube | 1.5 · Bajo | 1.6 · Moderado | 1.5 · Bajo |
+| 20:00 | 4.42 pleamar | 1.6 · Bajo | 1.7 · Moderado | 1.6 · Bajo |
+| 21:00 | 4.13 baja | 1.6 · Bajo | 1.7 · Moderado | 1.6 · Moderado |
+| 22:00 | 3.47 baja | 1.6 · Bajo | 1.7 · Moderado | 1.6 · Alto |
+| 23:00 | 2.67 baja | 1.4 · Bajo | 1.5 · Bajo | 1.5 · Bajo |
 
 ## Corrección con pluviómetros
 Pronóstico corregido con 1 boletín(es) del INAMHI: en esos días la lluvia medida fue 20 % de lo que estimaron los modelos. El pronóstico final es un promedio entre los modelos y lo medido (lo medido pesa 33 %), así que las cantidades de los modelos se multiplican por 0.73 (-27 %).
@@ -76,54 +76,54 @@ Del 28/10 07:00 al 29/10 07:00: el mayor acumulado fue 7.1 mm en Estación Bombe
 - Sur: medido 0.0 mm promedio (máx. 0.0 en La Pradera); modelos – mm
 
 ## Mareas (INOCAR)
-- Pleamar lunes 7 de diciembre 05:55: 4.32 m (normal)
-- Pleamar lunes 7 de diciembre 18:35: 4.45 m (alta (aguaje))
 - Pleamar martes 8 de diciembre 06:35: 4.29 m (normal)
 - Pleamar martes 8 de diciembre 19:15: 4.45 m (alta (aguaje))
 - Pleamar miércoles 9 de diciembre 07:15: 4.25 m (normal)
 - Pleamar miércoles 9 de diciembre 19:50: 4.43 m (alta (aguaje))
+- Pleamar jueves 10 de diciembre 07:50: 4.21 m (normal)
+- Pleamar jueves 10 de diciembre 20:25: 4.39 m (normal)
 
 ## Norte
-37.8 mm esperados en total hasta el miércoles 9 de diciembre. El día más lluvioso sería el miércoles 9 de diciembre: 23.4 mm (lluvia moderada, probabilidad de lluvia 88%). Riesgo de anegamiento alto en Los Vergeles / Orquídeas y Pascuales; moderado en Alborada, Bastión Popular, Flor de Bastión, Monte Sinaí, Mucho Lote, Samanes / Guayacanes, Sauces y Urdesa / Kennedy.
+52.5 mm esperados en total hasta el jueves 10 de diciembre. El día más lluvioso sería el miércoles 9 de diciembre: 21.9 mm (lluvia moderada, probabilidad de lluvia 98%). Riesgo de anegamiento alto en Los Vergeles / Orquídeas y Pascuales; moderado en Alborada, Bastión Popular, Flor de Bastión, Monte Sinaí, Mucho Lote, Samanes / Guayacanes, Sauces y Urdesa / Kennedy.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| lunes 7 de diciembre | 3.8 | 60% | 12% | 0.5 | Bajo |
-| martes 8 de diciembre (aguaje) | 10.6 | 79% | 31% | 3.0 | Bajo |
-| miércoles 9 de diciembre (aguaje) | 23.4 | 88% | 65% | 3.2 | Alto |
-| jueves 10 de diciembre (aguaje) | 27.3 | 94% | 69% | 6.0 | Alto |
-| viernes 11 de diciembre (aguaje) | 11.9 | 87% | 42% | 3.3 | Bajo |
-| sábado 12 de diciembre | 15.4 | 88% | 46% | 2.4 | Moderado |
-| domingo 13 de diciembre | 16.2 | 92% | 56% | 1.5 | Alto |
-| lunes 14 de diciembre | 15.7 | 96% | 63% | 1.4 | Alto |
+| martes 8 de diciembre (aguaje) | 9.5 | 85% | 27% | 3.3 | Bajo |
+| miércoles 9 de diciembre (aguaje) | 21.9 | 98% | 63% | 3.8 | Alto |
+| jueves 10 de diciembre (aguaje) | 21.1 | 90% | 67% | 6.0 | Alto |
+| viernes 11 de diciembre (aguaje) | 15.8 | 90% | 52% | 10.2 | Alto |
+| sábado 12 de diciembre | 21.6 | 85% | 67% | 2.6 | Alto |
+| domingo 13 de diciembre | 14.6 | 92% | 60% | 2.1 | Bajo |
+| lunes 14 de diciembre | 16.7 | 96% | 65% | 3.4 | Alto |
+| martes 15 de diciembre | 15.1 | 94% | 69% | 17.8 | Alto |
 
 ## Centro
-37.1 mm esperados en total hasta el miércoles 9 de diciembre. El día más lluvioso sería el miércoles 9 de diciembre: 23.7 mm (lluvia moderada, probabilidad de lluvia 88%). Riesgo de anegamiento alto en Batallón del Suburbio, Cristo del Consuelo y Suburbio Oeste (calle 29); moderado en Av. Quito y Av. Machala, Barrio Garay y Malecón / calle Panamá.
+48.0 mm esperados en total hasta el jueves 10 de diciembre. El día más lluvioso sería el miércoles 9 de diciembre: 21.8 mm (lluvia moderada, probabilidad de lluvia 96%). Riesgo de anegamiento alto en Batallón del Suburbio, Cristo del Consuelo y Suburbio Oeste (calle 29); moderado en Av. Quito y Av. Machala, Barrio Garay y Malecón / calle Panamá.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| lunes 7 de diciembre | 3.4 | 54% | 12% | 0.2 | Bajo |
-| martes 8 de diciembre (aguaje) | 10.0 | 67% | 27% | 1.4 | Bajo |
-| miércoles 9 de diciembre (aguaje) | 23.7 | 88% | 63% | 2.5 | Alto |
-| jueves 10 de diciembre (aguaje) | 23.3 | 94% | 67% | 11.0 | Alto |
-| viernes 11 de diciembre (aguaje) | 10.1 | 81% | 38% | 3.1 | Bajo |
-| sábado 12 de diciembre | 14.8 | 87% | 52% | 2.0 | Moderado |
-| domingo 13 de diciembre | 16.0 | 92% | 58% | 1.3 | Moderado |
-| lunes 14 de diciembre | 14.3 | 94% | 58% | 1.6 | Bajo |
+| martes 8 de diciembre (aguaje) | 8.4 | 75% | 17% | 4.4 | Bajo |
+| miércoles 9 de diciembre (aguaje) | 21.8 | 96% | 56% | 4.8 | Alto |
+| jueves 10 de diciembre (aguaje) | 17.8 | 90% | 60% | 11.3 | Alto |
+| viernes 11 de diciembre (aguaje) | 13.4 | 83% | 44% | 10.8 | Moderado |
+| sábado 12 de diciembre | 20.3 | 83% | 63% | 3.1 | Alto |
+| domingo 13 de diciembre | 13.9 | 90% | 60% | 0.9 | Bajo |
+| lunes 14 de diciembre | 14.8 | 96% | 62% | 1.9 | Moderado |
+| martes 15 de diciembre | 14.2 | 92% | 71% | 17.9 | Alto |
 
 ## Sur
-33.3 mm esperados en total hasta el miércoles 9 de diciembre. El día más lluvioso sería el miércoles 9 de diciembre: 21.8 mm (lluvia moderada, probabilidad de lluvia 90%). Riesgo de anegamiento alto en Fertisa, Guasmo Central, Guasmo Norte, Guasmo Sur, Isla Trinitaria y Unión de Bananeros; moderado en Barrio Centenario, La Floresta, La Pradera y Los Esteros.
+45.5 mm esperados en total hasta el jueves 10 de diciembre. El día más lluvioso sería el miércoles 9 de diciembre: 20.3 mm (lluvia moderada, probabilidad de lluvia 96%). Riesgo de anegamiento alto en Fertisa, Guasmo Central, Guasmo Norte, Guasmo Sur, Isla Trinitaria y Unión de Bananeros; moderado en Barrio Centenario, La Floresta, La Pradera y Los Esteros.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| lunes 7 de diciembre | 2.7 | 54% | 8% | 0.1 | Bajo |
-| martes 8 de diciembre (aguaje) | 8.8 | 71% | 27% | 1.2 | Bajo |
-| miércoles 9 de diciembre (aguaje) | 21.8 | 90% | 62% | 2.5 | Alto |
-| jueves 10 de diciembre (aguaje) | 23.6 | 98% | 67% | 11.4 | Alto |
-| viernes 11 de diciembre (aguaje) | 9.4 | 81% | 38% | 2.9 | Bajo |
-| sábado 12 de diciembre | 13.8 | 88% | 52% | 2.0 | Bajo |
-| domingo 13 de diciembre | 14.7 | 94% | 58% | 1.6 | Alto |
-| lunes 14 de diciembre | 13.1 | 94% | 56% | 1.9 | Bajo |
+| martes 8 de diciembre (aguaje) | 6.9 | 75% | 17% | 4.4 | Bajo |
+| miércoles 9 de diciembre (aguaje) | 20.3 | 96% | 56% | 4.8 | Alto |
+| jueves 10 de diciembre (aguaje) | 18.3 | 96% | 58% | 13.7 | Alto |
+| viernes 11 de diciembre (aguaje) | 12.5 | 81% | 40% | 21.6 | Muy alto |
+| sábado 12 de diciembre | 19.8 | 83% | 58% | 3.2 | Alto |
+| domingo 13 de diciembre | 13.9 | 92% | 63% | 0.7 | Bajo |
+| lunes 14 de diciembre | 13.7 | 94% | 60% | 1.9 | Bajo |
+| martes 15 de diciembre | 14.4 | 94% | 73% | 9.7 | Alto |
 
 ## El Niño
 - Estado NOAA: El Niño Advisory
