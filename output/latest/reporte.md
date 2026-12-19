@@ -1,11 +1,11 @@
-# Lluvias Guayaquil — 19/12/2026 10:34
+# Lluvias Guayaquil — 19/12/2026 14:56
 
-Lluvia prevista hasta el lunes 21 de diciembre: Norte 43 mm, Centro 43 mm, Sur 43 mm. Riesgo de anegamiento alto en Norte, Centro y Sur. Pleamares de hoy: 01:50 (4.19 m) y 14:35 (3.87 m). El Niño costero: Niño 1+2 en +6.4 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).
+Lluvia prevista hasta el lunes 21 de diciembre: Norte 50 mm, Centro 49 mm, Sur 47 mm. Riesgo de anegamiento alto en Norte, Centro y Sur. Pleamares de hoy: 01:50 (4.19 m) y 14:35 (3.87 m). El Niño costero: Niño 1+2 en +6.4 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).
 
 ## Hoy, sábado 19 de diciembre, hora por hora
-- **Norte:** Quedan 11.5 mm para el resto del día (total del día 13.5 mm). Lo más fuerte: entre 20:00 y 23:00, con 4.6 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe.
-- **Centro:** Quedan 12.3 mm para el resto del día (total del día 14.3 mm). Lo más fuerte: entre 20:00 y 23:00, con 4.7 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe.
-- **Sur:** Quedan 12.5 mm para el resto del día (total del día 14.2 mm). Lo más fuerte: entre 20:00 y 23:00, con 4.6 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe.
+- **Norte:** Quedan 13.0 mm para el resto del día (total del día 15.2 mm). Lo más fuerte: entre 20:00 y 23:00, con 5.9 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 21:00–00:00 (moderado).
+- **Centro:** Quedan 13.7 mm para el resto del día (total del día 16.1 mm). Lo más fuerte: entre 20:00 y 23:00, con 5.8 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 21:00–00:00 (moderado).
+- **Sur:** Quedan 13.2 mm para el resto del día (total del día 15.3 mm). Lo más fuerte: entre 20:00 y 23:00, con 5.4 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 21:00–00:00 (moderado).
 
 | Hora | Marea (m) | Norte mm · aneg. | Centro mm · aneg. | Sur mm · aneg. |
 |---|---|---|---|---|
@@ -17,54 +17,54 @@ Lluvia prevista hasta el lunes 21 de diciembre: Norte 43 mm, Centro 43 mm, Sur 4
 | 05:00 (pasó) | 2.47 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
 | 06:00 (pasó) | 1.88 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
 | 07:00 (pasó) | 1.41 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 08:00 (pasó) | 1.12 baja | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
-| 09:00 (pasó) | 1.06 bajamar | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
-| 10:00 (ahora) | 1.32 sube | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
-| 11:00 | 2.01 sube | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 12:00 | 2.86 sube | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 13:00 | 3.48 sube | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
-| 14:00 | 3.81 sube | 0.6 · Bajo | 0.7 · Bajo | 0.7 · Bajo |
-| 15:00 | 3.84 pleamar | 0.6 · Bajo | 0.7 · Bajo | 0.7 · Bajo |
-| 16:00 | 3.46 baja | 0.6 · Bajo | 0.7 · Bajo | 0.7 · Bajo |
-| 17:00 | 2.84 baja | 1.1 · Bajo | 1.2 · Bajo | 1.3 · Bajo |
-| 18:00 | 2.27 baja | 1.1 · Bajo | 1.2 · Bajo | 1.3 · Bajo |
-| 19:00 | 1.76 baja | 1.1 · Bajo | 1.2 · Bajo | 1.3 · Bajo |
-| 20:00 | 1.40 baja | 1.5 · Bajo | 1.6 · Bajo | 1.5 · Bajo |
-| 21:00 | 1.25 bajamar | 1.5 · Bajo | 1.6 · Bajo | 1.5 · Bajo |
-| 22:00 | 1.38 sube | 1.5 · Bajo | 1.6 · Bajo | 1.5 · Bajo |
-| 23:00 | 1.95 sube | 1.2 · Bajo | 1.2 · Bajo | 1.3 · Bajo |
+| 08:00 (pasó) | 1.12 baja | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 09:00 (pasó) | 1.06 bajamar | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 10:00 (pasó) | 1.32 sube | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 11:00 (pasó) | 2.01 sube | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 12:00 (pasó) | 2.86 sube | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 13:00 (pasó) | 3.48 sube | 0.1 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 14:00 (ahora) | 3.81 sube | 0.5 · Bajo | 0.7 · Bajo | 0.7 · Bajo |
+| 15:00 | 3.84 pleamar | 0.5 · Bajo | 0.7 · Bajo | 0.7 · Bajo |
+| 16:00 | 3.46 baja | 0.5 · Bajo | 0.7 · Bajo | 0.7 · Bajo |
+| 17:00 | 2.84 baja | 1.2 · Bajo | 1.4 · Bajo | 1.4 · Bajo |
+| 18:00 | 2.27 baja | 1.2 · Bajo | 1.4 · Bajo | 1.4 · Bajo |
+| 19:00 | 1.76 baja | 1.2 · Bajo | 1.4 · Bajo | 1.4 · Bajo |
+| 20:00 | 1.40 baja | 2.0 · Bajo | 1.9 · Bajo | 1.8 · Bajo |
+| 21:00 | 1.25 bajamar | 2.0 · Moderado | 1.9 · Moderado | 1.8 · Moderado |
+| 22:00 | 1.38 sube | 2.0 · Moderado | 1.9 · Moderado | 1.8 · Moderado |
+| 23:00 | 1.95 sube | 1.8 · Moderado | 1.7 · Moderado | 1.6 · Moderado |
 
 ## Mañana, domingo 20 de diciembre, hora por hora
-- **Norte:** Total del día: 13.9 mm. Lo más fuerte: entre 00:00 y 03:00, con 3.2 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-- **Centro:** Total del día: 11.7 mm. Lo más fuerte: entre 00:00 y 03:00, con 3.1 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
-- **Sur:** Total del día: 11.4 mm. Lo más fuerte: entre 00:00 y 03:00, con 3.3 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento.
+- **Norte:** Total del día: 16.9 mm. Lo más fuerte: entre 00:00 y 03:00, con 5.0 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento. Horas con riesgo de anegamiento: 00:00–03:00 (moderado).
+- **Centro:** Total del día: 14.0 mm. Lo más fuerte: entre 00:00 y 03:00, con 4.6 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento. Horas con riesgo de anegamiento: 00:00 (moderado), 01:00 (alto).
+- **Sur:** Total del día: 13.0 mm. Lo más fuerte: entre 00:00 y 03:00, con 4.3 mm. Ese aguacero coincide con marea alta en el río: el agua de las calles bajas saldrá lento. Horas con riesgo de anegamiento: 00:00 (moderado), 01:00 (alto).
 
 | Hora | Marea (m) | Norte mm · aneg. | Centro mm · aneg. | Sur mm · aneg. |
 |---|---|---|---|---|
-| 00:00 | 2.85 sube | 1.2 · Bajo | 1.2 · Bajo | 1.3 · Bajo |
-| 01:00 | 3.61 sube | 1.2 · Bajo | 1.2 · Bajo | 1.3 · Bajo |
-| 02:00 | 4.06 sube | 0.7 · Bajo | 0.6 · Bajo | 0.7 · Bajo |
-| 03:00 | 4.20 pleamar | 0.7 · Bajo | 0.6 · Bajo | 0.7 · Bajo |
-| 04:00 | 3.93 baja | 0.7 · Bajo | 0.6 · Bajo | 0.7 · Bajo |
-| 05:00 | 3.27 baja | 0.6 · Bajo | 0.6 · Bajo | 0.6 · Bajo |
-| 06:00 | 2.56 baja | 0.6 · Bajo | 0.6 · Bajo | 0.6 · Bajo |
-| 07:00 | 1.93 baja | 0.6 · Bajo | 0.6 · Bajo | 0.6 · Bajo |
-| 08:00 | 1.45 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 09:00 | 1.15 baja | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 10:00 | 1.02 bajamar | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 11:00 | 1.19 sube | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 12:00 | 1.88 sube | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 13:00 | 2.79 sube | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
-| 14:00 | 3.47 sube | 0.6 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 15:00 | 3.88 sube | 0.6 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 16:00 | 3.97 pleamar | 0.6 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
-| 17:00 | 3.65 baja | 0.9 · Bajo | 0.7 · Bajo | 0.5 · Bajo |
-| 18:00 | 3.07 baja | 0.9 · Bajo | 0.7 · Bajo | 0.5 · Bajo |
-| 19:00 | 2.46 baja | 0.9 · Bajo | 0.7 · Bajo | 0.5 · Bajo |
-| 20:00 | 1.92 baja | 0.4 · Bajo | 0.3 · Bajo | 0.2 · Bajo |
-| 21:00 | 1.53 baja | 0.4 · Bajo | 0.3 · Bajo | 0.2 · Bajo |
-| 22:00 | 1.31 bajamar | 0.4 · Bajo | 0.3 · Bajo | 0.2 · Bajo |
-| 23:00 | 1.32 sube | 0.2 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 00:00 | 2.85 sube | 1.8 · Moderado | 1.7 · Moderado | 1.6 · Moderado |
+| 01:00 | 3.61 sube | 1.8 · Moderado | 1.7 · Alto | 1.6 · Alto |
+| 02:00 | 4.06 sube | 1.4 · Moderado | 1.2 · Bajo | 1.2 · Bajo |
+| 03:00 | 4.20 pleamar | 1.4 · Bajo | 1.2 · Bajo | 1.2 · Bajo |
+| 04:00 | 3.93 baja | 1.4 · Bajo | 1.2 · Bajo | 1.2 · Bajo |
+| 05:00 | 3.27 baja | 1.0 · Bajo | 0.9 · Bajo | 0.8 · Bajo |
+| 06:00 | 2.56 baja | 1.0 · Bajo | 0.9 · Bajo | 0.8 · Bajo |
+| 07:00 | 1.93 baja | 1.0 · Bajo | 0.9 · Bajo | 0.8 · Bajo |
+| 08:00 | 1.45 baja | 0.2 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 09:00 | 1.15 baja | 0.2 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 10:00 | 1.02 bajamar | 0.2 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 11:00 | 1.19 sube | 0.2 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 12:00 | 1.88 sube | 0.2 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 13:00 | 2.79 sube | 0.2 · Bajo | 0.1 · Bajo | 0.1 · Bajo |
+| 14:00 | 3.47 sube | 0.6 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
+| 15:00 | 3.88 sube | 0.6 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
+| 16:00 | 3.97 pleamar | 0.6 · Bajo | 0.4 · Bajo | 0.4 · Bajo |
+| 17:00 | 3.65 baja | 0.7 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 18:00 | 3.07 baja | 0.7 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 19:00 | 2.46 baja | 0.7 · Bajo | 0.5 · Bajo | 0.4 · Bajo |
+| 20:00 | 1.92 baja | 0.3 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 21:00 | 1.53 baja | 0.3 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 22:00 | 1.31 bajamar | 0.3 · Bajo | 0.2 · Bajo | 0.2 · Bajo |
+| 23:00 | 1.32 sube | 0.2 · Bajo | 0.2 · Bajo | 0.1 · Bajo |
 
 ## Corrección con pluviómetros
 Pronóstico corregido con 1 boletín(es) del INAMHI: en esos días la lluvia medida fue 20 % de lo que estimaron los modelos. El pronóstico final es un promedio entre los modelos y lo medido (lo medido pesa 33 %), así que las cantidades de los modelos se multiplican por 0.73 (-27 %).
@@ -84,46 +84,46 @@ Del 28/10 07:00 al 29/10 07:00: el mayor acumulado fue 7.1 mm en Estación Bombe
 - Pleamar lunes 21 de diciembre 16:50: 4.15 m (normal)
 
 ## Norte
-42.9 mm esperados en total hasta el lunes 21 de diciembre. El día más lluvioso sería el lunes 21 de diciembre: 17.5 mm (lluvia moderada, probabilidad de lluvia 96%). Riesgo de anegamiento alto en Los Vergeles / Orquídeas y Pascuales; moderado en Alborada, Bastión Popular, Flor de Bastión, Monte Sinaí, Mucho Lote, Samanes / Guayacanes, Sauces y Urdesa / Kennedy.
+49.9 mm esperados en total hasta el lunes 21 de diciembre. El día más lluvioso sería el lunes 21 de diciembre: 20.0 mm (lluvia moderada, probabilidad de lluvia 96%). Riesgo de anegamiento alto en Los Vergeles / Orquídeas y Pascuales; moderado en Alborada, Bastión Popular, Flor de Bastión, Monte Sinaí, Mucho Lote, Samanes / Guayacanes, Sauces y Urdesa / Kennedy.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| sábado 19 de diciembre | 11.5 | 69% | 40% | 5.9 | Bajo |
-| domingo 20 de diciembre | 13.9 | 83% | 46% | 3.4 | Bajo |
-| lunes 21 de diciembre | 17.5 | 96% | 58% | 5.0 | Alto |
-| martes 22 de diciembre | 20.0 | 90% | 46% | 2.1 | Alto |
-| miércoles 23 de diciembre (aguaje) | 13.1 | 88% | 52% | 4.0 | Bajo |
-| jueves 24 de diciembre (aguaje) | 19.9 | 98% | 73% | 6.9 | Alto |
-| viernes 25 de diciembre (aguaje) | 24.8 | 98% | 79% | 23.7 | Muy alto |
-| sábado 26 de diciembre (aguaje) | 21.4 | 94% | 71% | 15.9 | Alto |
+| sábado 19 de diciembre | 13.0 | 81% | 46% | 3.4 | Moderado |
+| domingo 20 de diciembre | 16.9 | 90% | 54% | 3.4 | Alto |
+| lunes 21 de diciembre | 20.0 | 96% | 60% | 3.8 | Alto |
+| martes 22 de diciembre | 22.5 | 96% | 62% | 5.5 | Alto |
+| miércoles 23 de diciembre (aguaje) | 13.9 | 88% | 65% | 4.8 | Bajo |
+| jueves 24 de diciembre (aguaje) | 24.3 | 96% | 87% | 30.7 | Muy alto |
+| viernes 25 de diciembre (aguaje) | 22.4 | 96% | 75% | 4.3 | Alto |
+| sábado 26 de diciembre (aguaje) | 22.5 | 94% | 63% | 4.0 | Alto |
 
 ## Centro
-43.2 mm esperados en total hasta el lunes 21 de diciembre. El día más lluvioso sería el lunes 21 de diciembre: 19.2 mm (lluvia moderada, probabilidad de lluvia 94%). Riesgo de anegamiento alto en Batallón del Suburbio, Cristo del Consuelo y Suburbio Oeste (calle 29); moderado en Av. Quito y Av. Machala, Barrio Garay y Malecón / calle Panamá.
+49.3 mm esperados en total hasta el lunes 21 de diciembre. El día más lluvioso sería el lunes 21 de diciembre: 21.6 mm (lluvia moderada, probabilidad de lluvia 96%). Riesgo de anegamiento alto en Batallón del Suburbio, Cristo del Consuelo y Suburbio Oeste (calle 29); moderado en Av. Quito y Av. Machala, Barrio Garay y Malecón / calle Panamá.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| sábado 19 de diciembre | 12.3 | 69% | 46% | 1.8 | Bajo |
-| domingo 20 de diciembre | 11.7 | 83% | 37% | 2.9 | Bajo |
-| lunes 21 de diciembre | 19.2 | 94% | 58% | 5.1 | Alto |
-| martes 22 de diciembre | 22.5 | 90% | 42% | 4.0 | Alto |
-| miércoles 23 de diciembre (aguaje) | 13.4 | 87% | 48% | 2.3 | Bajo |
-| jueves 24 de diciembre (aguaje) | 19.5 | 96% | 73% | 12.7 | Alto |
-| viernes 25 de diciembre (aguaje) | 26.2 | 98% | 77% | 25.4 | Muy alto |
-| sábado 26 de diciembre (aguaje) | 21.5 | 94% | 65% | 15.4 | Alto |
+| sábado 19 de diciembre | 13.7 | 81% | 48% | 1.5 | Moderado |
+| domingo 20 de diciembre | 14.0 | 90% | 48% | 2.9 | Alto |
+| lunes 21 de diciembre | 21.6 | 96% | 62% | 3.8 | Alto |
+| martes 22 de diciembre | 25.0 | 94% | 60% | 5.3 | Alto |
+| miércoles 23 de diciembre (aguaje) | 15.2 | 88% | 62% | 5.5 | Moderado |
+| jueves 24 de diciembre (aguaje) | 24.1 | 96% | 83% | 14.0 | Alto |
+| viernes 25 de diciembre (aguaje) | 23.5 | 96% | 71% | 4.8 | Alto |
+| sábado 26 de diciembre (aguaje) | 23.1 | 94% | 60% | 1.6 | Alto |
 
 ## Sur
-43.2 mm esperados en total hasta el lunes 21 de diciembre. El día más lluvioso sería el lunes 21 de diciembre: 19.3 mm (lluvia moderada, probabilidad de lluvia 96%). Riesgo de anegamiento alto en Fertisa, Guasmo Central, Guasmo Norte, Guasmo Sur, Isla Trinitaria y Unión de Bananeros; moderado en Barrio Centenario, La Floresta, La Pradera y Los Esteros.
+47.1 mm esperados en total hasta el lunes 21 de diciembre. El día más lluvioso sería el lunes 21 de diciembre: 20.9 mm (lluvia moderada, probabilidad de lluvia 96%). Riesgo de anegamiento alto en Fertisa, Guasmo Central, Guasmo Norte, Guasmo Sur, Isla Trinitaria y Unión de Bananeros; moderado en Barrio Centenario, La Floresta, La Pradera y Los Esteros.
 
 | Día | Lluvia (mm) | Prob. ≥1 mm | ≥10 mm | Intens. máx (mm/h) | Anegamiento |
 |---|---|---|---|---|---|
-| sábado 19 de diciembre | 12.5 | 77% | 46% | 1.5 | Bajo |
-| domingo 20 de diciembre | 11.4 | 87% | 35% | 3.2 | Bajo |
-| lunes 21 de diciembre | 19.3 | 96% | 65% | 4.9 | Alto |
-| martes 22 de diciembre | 22.0 | 92% | 44% | 3.4 | Alto |
-| miércoles 23 de diciembre (aguaje) | 12.7 | 88% | 42% | 1.9 | Bajo |
-| jueves 24 de diciembre (aguaje) | 19.6 | 96% | 73% | 18.8 | Muy alto |
-| viernes 25 de diciembre (aguaje) | 26.3 | 98% | 83% | 23.3 | Muy alto |
-| sábado 26 de diciembre (aguaje) | 22.6 | 94% | 69% | 13.4 | Alto |
+| sábado 19 de diciembre | 13.2 | 85% | 48% | 1.7 | Moderado |
+| domingo 20 de diciembre | 13.0 | 87% | 46% | 2.6 | Alto |
+| lunes 21 de diciembre | 20.9 | 96% | 63% | 3.8 | Alto |
+| martes 22 de diciembre | 24.8 | 94% | 60% | 4.9 | Alto |
+| miércoles 23 de diciembre (aguaje) | 15.1 | 92% | 62% | 5.7 | Alto |
+| jueves 24 de diciembre (aguaje) | 22.2 | 98% | 79% | 15.5 | Alto |
+| viernes 25 de diciembre (aguaje) | 24.2 | 98% | 73% | 5.1 | Alto |
+| sábado 26 de diciembre (aguaje) | 24.3 | 100% | 63% | 1.3 | Alto |
 
 ## El Niño
 - Estado NOAA: El Niño Advisory
