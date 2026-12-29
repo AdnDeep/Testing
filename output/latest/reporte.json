@@ -1,7 +1,7 @@
 {
  "meta": {
-  "emitido_iso": "2026-12-29T07:58-05:00",
-  "emitido_texto": "29/12/2026 07:58",
+  "emitido_iso": "2026-12-29T17:20-05:00",
+  "emitido_texto": "29/12/2026 17:20",
   "ventana_texto": "De hoy, martes 29 de diciembre, al jueves 31 de diciembre",
   "miembros_total": 52,
   "modelos_ok": [
@@ -15,13 +15,13 @@
    "INOCAR — marea astronómica de Guayaquil (río Guayas)",
    "INAMHI — boletín diario Guayaquil-Durán (lluvia medida en 24 h)"
   ],
-  "titular": "Lluvia prevista hasta el jueves 31 de diciembre: Norte 67 mm, Centro 67 mm, Sur 67 mm. Riesgo de anegamiento muy alto en Norte. Pleamares de hoy: 11:10 (4.36 m) y 23:40 (4.75 m). El Niño costero: Niño 1+2 en +5.2 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).",
+  "titular": "Lluvia prevista hasta el jueves 31 de diciembre: Norte 52 mm, Centro 49 mm, Sur 48 mm. Riesgo de anegamiento alto en Norte, Centro y Sur. Pleamares de hoy: 11:10 (4.36 m) y 23:40 (4.75 m). El Niño costero: Niño 1+2 en +5.2 °C (cálida extraordinaria). Cifras corregidas con pluviómetros del INAMHI (×0.73).",
   "fuentes_texto": "Modelos: NOAA GFS 0,25° — solo intensidad, NOAA AIGFS (IA), ECCC GEM Global — solo intensidad, NOAA GEFS (ensamble) — 31 miembros, ECCC GEPS (ensamble) — 21 miembros (vía Open-Meteo) · El Niño: NOAA CPC · Normales: NASA POWER · Marea: INOCAR"
  },
  "hoy": {
   "fecha": "2026-12-29",
   "etiqueta": "martes 29 de diciembre",
-  "ahora": "07:00",
+  "ahora": "17:00",
   "horas": [
    {
     "hora": "00:00",
@@ -242,29 +242,29 @@
    },
    {
     "hora": "07:00",
-    "pasada": false,
-    "actual": true,
+    "pasada": true,
+    "actual": false,
     "marea_m": 1.08,
     "marea_estado": "sube",
     "marea_clase": 0,
     "zonas": {
      "norte": {
       "lluvia_mm": 1.0,
-      "prob": 0.62,
+      "prob": 0.79,
       "intensidad_mmh": 6.2,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
       "lluvia_mm": 1.0,
-      "prob": 0.63,
+      "prob": 0.73,
       "intensidad_mmh": 0.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
       "lluvia_mm": 1.1,
-      "prob": 0.69,
+      "prob": 0.79,
       "intensidad_mmh": 0.5,
       "riesgo": "Bajo",
       "sectores": []
@@ -273,30 +273,36 @@
    },
    {
     "hora": "08:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 2.28,
     "marea_estado": "sube",
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.9,
-      "prob": 0.67,
-      "intensidad_mmh": 6.7,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 1.3,
+      "prob": 0.79,
+      "intensidad_mmh": 8.5,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Pascuales",
+       "Flor de Bastión",
+       "Bastión Popular",
+       "Monte Sinaí",
+       "Los Vergeles / Orquídeas"
+      ]
      },
      "centro": {
-      "lluvia_mm": 0.9,
-      "prob": 0.65,
-      "intensidad_mmh": 0.6,
+      "lluvia_mm": 1.3,
+      "prob": 0.77,
+      "intensidad_mmh": 0.3,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.9,
-      "prob": 0.67,
-      "intensidad_mmh": 0.5,
+      "lluvia_mm": 1.5,
+      "prob": 0.81,
+      "intensidad_mmh": 0.2,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -304,30 +310,36 @@
    },
    {
     "hora": "09:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 3.34,
     "marea_estado": "sube",
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.9,
-      "prob": 0.58,
-      "intensidad_mmh": 5.6,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 1.3,
+      "prob": 0.81,
+      "intensidad_mmh": 8.8,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Pascuales",
+       "Flor de Bastión",
+       "Bastión Popular",
+       "Monte Sinaí",
+       "Los Vergeles / Orquídeas"
+      ]
      },
      "centro": {
-      "lluvia_mm": 0.9,
-      "prob": 0.56,
+      "lluvia_mm": 1.3,
+      "prob": 0.67,
       "intensidad_mmh": 0.8,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.9,
-      "prob": 0.62,
-      "intensidad_mmh": 0.6,
+      "lluvia_mm": 1.5,
+      "prob": 0.71,
+      "intensidad_mmh": 0.7,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -335,38 +347,41 @@
    },
    {
     "hora": "10:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 4.01,
     "marea_estado": "sube",
     "marea_clase": 1,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.9,
-      "prob": 0.69,
-      "intensidad_mmh": 3.4,
+      "lluvia_mm": 1.3,
+      "prob": 0.85,
+      "intensidad_mmh": 5.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 0.9,
-      "prob": 0.69,
-      "intensidad_mmh": 0.7,
+      "lluvia_mm": 1.3,
+      "prob": 0.81,
+      "intensidad_mmh": 0.9,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.9,
-      "prob": 0.73,
-      "intensidad_mmh": 0.8,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 1.5,
+      "prob": 0.85,
+      "intensidad_mmh": 0.9,
+      "riesgo": "Alto",
+      "sectores": [
+       "Guasmo Sur",
+       "Unión de Bananeros"
+      ]
      }
     }
    },
    {
     "hora": "11:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 4.35,
     "marea_estado": "pleamar",
@@ -374,22 +389,22 @@
     "zonas": {
      "norte": {
       "lluvia_mm": 0.6,
-      "prob": 0.69,
-      "intensidad_mmh": 0.8,
+      "prob": 0.83,
+      "intensidad_mmh": 1.4,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
       "lluvia_mm": 0.6,
-      "prob": 0.69,
-      "intensidad_mmh": 0.1,
+      "prob": 0.83,
+      "intensidad_mmh": 0.6,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.6,
-      "prob": 0.71,
-      "intensidad_mmh": 0.3,
+      "lluvia_mm": 0.8,
+      "prob": 0.88,
+      "intensidad_mmh": 1.1,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -397,7 +412,7 @@
    },
    {
     "hora": "12:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 4.18,
     "marea_estado": "baja",
@@ -405,22 +420,22 @@
     "zonas": {
      "norte": {
       "lluvia_mm": 0.6,
-      "prob": 0.6,
-      "intensidad_mmh": 0.7,
+      "prob": 0.63,
+      "intensidad_mmh": 0.8,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
       "lluvia_mm": 0.6,
-      "prob": 0.58,
+      "prob": 0.63,
       "intensidad_mmh": 0.7,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.6,
-      "prob": 0.62,
-      "intensidad_mmh": 0.8,
+      "lluvia_mm": 0.8,
+      "prob": 0.73,
+      "intensidad_mmh": 1.0,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -428,7 +443,7 @@
    },
    {
     "hora": "13:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 3.52,
     "marea_estado": "baja",
@@ -436,22 +451,22 @@
     "zonas": {
      "norte": {
       "lluvia_mm": 0.6,
-      "prob": 0.65,
-      "intensidad_mmh": 1.2,
+      "prob": 0.6,
+      "intensidad_mmh": 0.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
       "lluvia_mm": 0.6,
-      "prob": 0.65,
-      "intensidad_mmh": 1.1,
+      "prob": 0.6,
+      "intensidad_mmh": 0.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.6,
-      "prob": 0.67,
-      "intensidad_mmh": 1.1,
+      "lluvia_mm": 0.8,
+      "prob": 0.69,
+      "intensidad_mmh": 0.4,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -459,30 +474,30 @@
    },
    {
     "hora": "14:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 2.74,
     "marea_estado": "baja",
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.67,
-      "intensidad_mmh": 1.6,
+      "lluvia_mm": 1.2,
+      "prob": 0.6,
+      "intensidad_mmh": 1.4,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.6,
-      "prob": 0.67,
-      "intensidad_mmh": 1.6,
+      "lluvia_mm": 1.4,
+      "prob": 0.6,
+      "intensidad_mmh": 1.4,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.6,
-      "prob": 0.65,
-      "intensidad_mmh": 1.6,
+      "lluvia_mm": 1.5,
+      "prob": 0.69,
+      "intensidad_mmh": 1.2,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -490,30 +505,30 @@
    },
    {
     "hora": "15:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 2.09,
     "marea_estado": "baja",
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.63,
-      "intensidad_mmh": 2.2,
+      "lluvia_mm": 1.2,
+      "prob": 0.56,
+      "intensidad_mmh": 1.6,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.6,
-      "prob": 0.63,
-      "intensidad_mmh": 2.2,
+      "lluvia_mm": 1.4,
+      "prob": 0.56,
+      "intensidad_mmh": 1.6,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.6,
-      "prob": 0.62,
-      "intensidad_mmh": 1.9,
+      "lluvia_mm": 1.5,
+      "prob": 0.58,
+      "intensidad_mmh": 1.5,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -521,30 +536,30 @@
    },
    {
     "hora": "16:00",
-    "pasada": false,
+    "pasada": true,
     "actual": false,
     "marea_m": 1.55,
     "marea_estado": "baja",
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.67,
-      "intensidad_mmh": 1.8,
+      "lluvia_mm": 1.2,
+      "prob": 0.58,
+      "intensidad_mmh": 1.7,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.6,
-      "prob": 0.67,
-      "intensidad_mmh": 1.8,
+      "lluvia_mm": 1.4,
+      "prob": 0.58,
+      "intensidad_mmh": 1.7,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.6,
-      "prob": 0.65,
-      "intensidad_mmh": 1.6,
+      "lluvia_mm": 1.5,
+      "prob": 0.58,
+      "intensidad_mmh": 1.7,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -553,29 +568,29 @@
    {
     "hora": "17:00",
     "pasada": false,
-    "actual": false,
+    "actual": true,
     "marea_m": 0.95,
     "marea_estado": "baja",
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.5,
-      "prob": 0.65,
-      "intensidad_mmh": 2.1,
+      "lluvia_mm": 1.2,
+      "prob": 0.6,
+      "intensidad_mmh": 1.4,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.7,
-      "prob": 0.65,
-      "intensidad_mmh": 1.9,
+      "lluvia_mm": 1.4,
+      "prob": 0.6,
+      "intensidad_mmh": 1.4,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.7,
-      "prob": 0.65,
-      "intensidad_mmh": 2.1,
+      "lluvia_mm": 1.4,
+      "prob": 0.6,
+      "intensidad_mmh": 1.4,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -590,28 +605,25 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.5,
-      "prob": 0.65,
-      "intensidad_mmh": 4.0,
+      "lluvia_mm": 1.2,
+      "prob": 0.6,
+      "intensidad_mmh": 1.1,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.7,
-      "prob": 0.65,
-      "intensidad_mmh": 4.0,
+      "lluvia_mm": 1.4,
+      "prob": 0.58,
+      "intensidad_mmh": 1.1,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.7,
-      "prob": 0.67,
-      "intensidad_mmh": 4.6,
-      "riesgo": "Moderado",
-      "sectores": [
-       "Guasmo Norte",
-       "Guasmo Central"
-      ]
+      "lluvia_mm": 1.4,
+      "prob": 0.56,
+      "intensidad_mmh": 1.1,
+      "riesgo": "Bajo",
+      "sectores": []
      }
     }
    },
@@ -624,31 +636,25 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.5,
-      "prob": 0.65,
-      "intensidad_mmh": 8.2,
+      "lluvia_mm": 1.2,
+      "prob": 0.58,
+      "intensidad_mmh": 1.1,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.7,
-      "prob": 0.65,
-      "intensidad_mmh": 8.2,
-      "riesgo": "Moderado",
-      "sectores": [
-       "Suburbio Oeste (calle 29)",
-       "Batallón del Suburbio"
-      ]
+      "lluvia_mm": 1.4,
+      "prob": 0.56,
+      "intensidad_mmh": 1.1,
+      "riesgo": "Bajo",
+      "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.7,
-      "prob": 0.69,
-      "intensidad_mmh": 6.7,
-      "riesgo": "Moderado",
-      "sectores": [
-       "Guasmo Norte",
-       "Guasmo Central"
-      ]
+      "lluvia_mm": 1.4,
+      "prob": 0.56,
+      "intensidad_mmh": 1.1,
+      "riesgo": "Bajo",
+      "sectores": []
      }
     }
    },
@@ -661,37 +667,25 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.5,
-      "prob": 0.67,
-      "intensidad_mmh": 13.8,
-      "riesgo": "Moderado",
-      "sectores": [
-       "Pascuales",
-       "Flor de Bastión",
-       "Bastión Popular",
-       "Los Vergeles / Orquídeas"
-      ]
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 0.9,
+      "riesgo": "Bajo",
+      "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.6,
-      "prob": 0.69,
-      "intensidad_mmh": 13.8,
-      "riesgo": "Moderado",
-      "sectores": [
-       "Suburbio Oeste (calle 29)",
-       "Batallón del Suburbio"
-      ]
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 0.9,
+      "riesgo": "Bajo",
+      "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.6,
-      "prob": 0.69,
-      "intensidad_mmh": 5.3,
-      "riesgo": "Moderado",
-      "sectores": [
-       "Guasmo Norte",
-       "Guasmo Central",
-       "Guasmo Sur"
-      ]
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 1.0,
+      "riesgo": "Bajo",
+      "sectores": []
      }
     }
    },
@@ -704,29 +698,25 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.5,
-      "prob": 0.67,
-      "intensidad_mmh": 14.5,
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 1.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.6,
-      "prob": 0.67,
-      "intensidad_mmh": 4.9,
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 1.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.6,
-      "prob": 0.67,
-      "intensidad_mmh": 0.8,
-      "riesgo": "Moderado",
-      "sectores": [
-       "Guasmo Norte",
-       "Guasmo Central",
-       "Guasmo Sur"
-      ]
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 2.0,
+      "riesgo": "Bajo",
+      "sectores": []
      }
     }
    },
@@ -739,31 +729,25 @@
     "marea_clase": 1,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.5,
-      "prob": 0.65,
-      "intensidad_mmh": 2.6,
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 5.1,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.6,
-      "prob": 0.63,
-      "intensidad_mmh": 1.3,
-      "riesgo": "Moderado",
-      "sectores": [
-       "Malecón / calle Panamá"
-      ]
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 5.1,
+      "riesgo": "Bajo",
+      "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.6,
-      "prob": 0.65,
-      "intensidad_mmh": 2.0,
-      "riesgo": "Alto",
-      "sectores": [
-       "Guasmo Norte",
-       "Guasmo Central",
-       "Guasmo Sur"
-      ]
+      "lluvia_mm": 0.5,
+      "prob": 0.56,
+      "intensidad_mmh": 5.6,
+      "riesgo": "Bajo",
+      "sectores": []
      }
     }
    },
@@ -776,16 +760,16 @@
     "marea_clase": 2,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.62,
-      "intensidad_mmh": 1.7,
+      "lluvia_mm": 0.4,
+      "prob": 0.54,
+      "intensidad_mmh": 11.6,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.3,
-      "prob": 0.62,
-      "intensidad_mmh": 1.7,
+      "lluvia_mm": 0.4,
+      "prob": 0.56,
+      "intensidad_mmh": 11.6,
       "riesgo": "Moderado",
       "sectores": [
        "Suburbio Oeste (calle 29)",
@@ -795,29 +779,34 @@
       ]
      },
      "sur": {
-      "lluvia_mm": 1.4,
-      "prob": 0.63,
-      "intensidad_mmh": 1.5,
-      "riesgo": "Alto",
+      "lluvia_mm": 0.4,
+      "prob": 0.56,
+      "intensidad_mmh": 5.7,
+      "riesgo": "Moderado",
       "sectores": [
+       "Los Esteros",
+       "Isla Trinitaria",
+       "La Floresta",
+       "Fertisa",
        "Guasmo Norte",
        "Guasmo Central",
-       "Guasmo Sur"
+       "Guasmo Sur",
+       "Unión de Bananeros"
       ]
      }
     }
    }
   ],
   "resumen": {
-   "norte": "Quedan 20.3 mm para el resto del día (total del día 27.7 mm). Lo más fuerte: entre 17:00 y 20:00, con 4.6 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 20:00 (moderado).",
-   "centro": "Quedan 21.4 mm para el resto del día (total del día 28.7 mm). Lo más fuerte: entre 17:00 y 20:00, con 5.1 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 19:00–21:00 (moderado), 22:00–00:00 (moderado).",
-   "sur": "Quedan 21.7 mm para el resto del día (total del día 29.1 mm). Lo más fuerte: entre 17:00 y 20:00, con 5.0 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 18:00–22:00 (moderado), 22:00–00:00 (alto)."
+   "norte": "Quedan 5.5 mm para el resto del día (total del día 23.0 mm). Lo más fuerte: entre 17:00 y 20:00, con 3.5 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe.",
+   "centro": "Quedan 6.3 mm para el resto del día (total del día 24.5 mm). Lo más fuerte: entre 17:00 y 20:00, con 4.3 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 23:00 (moderado).",
+   "sur": "Quedan 6.2 mm para el resto del día (total del día 26.0 mm). Lo más fuerte: entre 17:00 y 20:00, con 4.3 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 23:00 (moderado)."
   }
  },
  "manana": {
   "fecha": "2026-12-30",
   "etiqueta": "miércoles 30 de diciembre",
-  "ahora": "07:00",
+  "ahora": "17:00",
   "horas": [
    {
     "hora": "00:00",
@@ -828,16 +817,16 @@
     "marea_clase": 2,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.58,
-      "intensidad_mmh": 0.8,
+      "lluvia_mm": 0.4,
+      "prob": 0.46,
+      "intensidad_mmh": 16.7,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.3,
-      "prob": 0.54,
-      "intensidad_mmh": 0.2,
+      "lluvia_mm": 0.4,
+      "prob": 0.48,
+      "intensidad_mmh": 12.2,
       "riesgo": "Moderado",
       "sectores": [
        "Suburbio Oeste (calle 29)",
@@ -847,13 +836,19 @@
       ]
      },
      "sur": {
-      "lluvia_mm": 1.4,
-      "prob": 0.56,
-      "intensidad_mmh": 0.1,
-      "riesgo": "Alto",
+      "lluvia_mm": 0.4,
+      "prob": 0.46,
+      "intensidad_mmh": 2.8,
+      "riesgo": "Moderado",
       "sectores": [
+       "Los Esteros",
+       "Isla Trinitaria",
+       "La Floresta",
+       "Fertisa",
+       "Guasmo Norte",
        "Guasmo Central",
-       "Guasmo Sur"
+       "Guasmo Sur",
+       "Unión de Bananeros"
       ]
      }
     }
@@ -867,28 +862,25 @@
     "marea_clase": 2,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.58,
-      "intensidad_mmh": 0.1,
+      "lluvia_mm": 0.4,
+      "prob": 0.46,
+      "intensidad_mmh": 12.4,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.3,
-      "prob": 0.56,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.48,
+      "intensidad_mmh": 4.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.4,
-      "prob": 0.58,
-      "intensidad_mmh": 0.0,
-      "riesgo": "Alto",
-      "sectores": [
-       "Guasmo Central",
-       "Guasmo Sur"
-      ]
+      "lluvia_mm": 0.4,
+      "prob": 0.46,
+      "intensidad_mmh": 2.4,
+      "riesgo": "Bajo",
+      "sectores": []
      }
     }
    },
@@ -901,27 +893,25 @@
     "marea_clase": 1,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.2,
-      "prob": 0.56,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.46,
+      "intensidad_mmh": 1.9,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.2,
-      "prob": 0.54,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.3,
+      "prob": 0.5,
+      "intensidad_mmh": 0.9,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.2,
-      "prob": 0.56,
-      "intensidad_mmh": 0.0,
-      "riesgo": "Alto",
-      "sectores": [
-       "Guasmo Sur"
-      ]
+      "lluvia_mm": 0.4,
+      "prob": 0.5,
+      "intensidad_mmh": 1.1,
+      "riesgo": "Bajo",
+      "sectores": []
      }
     }
    },
@@ -934,23 +924,23 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.2,
-      "prob": 0.54,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.4,
+      "intensidad_mmh": 0.3,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.2,
-      "prob": 0.54,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.3,
+      "prob": 0.42,
+      "intensidad_mmh": 0.3,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.2,
-      "prob": 0.56,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.42,
+      "intensidad_mmh": 0.4,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -965,23 +955,23 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.2,
-      "prob": 0.54,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.42,
+      "intensidad_mmh": 0.1,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.2,
-      "prob": 0.54,
+      "lluvia_mm": 0.3,
+      "prob": 0.44,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.2,
-      "prob": 0.56,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.44,
+      "intensidad_mmh": 0.2,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -996,22 +986,22 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.9,
-      "prob": 0.5,
+      "lluvia_mm": 0.3,
+      "prob": 0.4,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.1,
-      "prob": 0.52,
+      "lluvia_mm": 0.3,
+      "prob": 0.42,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.1,
-      "prob": 0.54,
+      "lluvia_mm": 0.3,
+      "prob": 0.4,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
@@ -1027,22 +1017,22 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.9,
-      "prob": 0.42,
+      "lluvia_mm": 0.3,
+      "prob": 0.37,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.1,
-      "prob": 0.48,
+      "lluvia_mm": 0.3,
+      "prob": 0.33,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.1,
-      "prob": 0.5,
+      "lluvia_mm": 0.3,
+      "prob": 0.31,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
@@ -1058,22 +1048,22 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.9,
-      "prob": 0.42,
+      "lluvia_mm": 0.3,
+      "prob": 0.33,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.1,
-      "prob": 0.48,
+      "lluvia_mm": 0.3,
+      "prob": 0.31,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.1,
-      "prob": 0.52,
+      "lluvia_mm": 0.3,
+      "prob": 0.31,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
@@ -1089,22 +1079,22 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.6,
-      "prob": 0.42,
+      "lluvia_mm": 0.4,
+      "prob": 0.29,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 0.7,
-      "prob": 0.46,
+      "lluvia_mm": 0.4,
+      "prob": 0.35,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.6,
-      "prob": 0.5,
+      "lluvia_mm": 0.4,
+      "prob": 0.35,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
@@ -1120,22 +1110,22 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.6,
+      "lluvia_mm": 0.4,
       "prob": 0.33,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 0.7,
-      "prob": 0.35,
+      "lluvia_mm": 0.4,
+      "prob": 0.29,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.6,
-      "prob": 0.4,
+      "lluvia_mm": 0.4,
+      "prob": 0.31,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
@@ -1151,21 +1141,21 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.6,
-      "prob": 0.44,
-      "intensidad_mmh": 0.1,
+      "lluvia_mm": 0.4,
+      "prob": 0.48,
+      "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 0.7,
-      "prob": 0.44,
+      "lluvia_mm": 0.4,
+      "prob": 0.48,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 0.6,
+      "lluvia_mm": 0.4,
       "prob": 0.5,
       "intensidad_mmh": 0.0,
       "riesgo": "Bajo",
@@ -1182,23 +1172,23 @@
     "marea_clase": 1,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.5,
-      "prob": 0.4,
+      "lluvia_mm": 0.4,
+      "prob": 0.52,
       "intensidad_mmh": 0.1,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 0.6,
-      "prob": 0.46,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.56,
+      "intensidad_mmh": 0.1,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
       "lluvia_mm": 0.5,
-      "prob": 0.52,
-      "intensidad_mmh": 0.0,
+      "prob": 0.58,
+      "intensidad_mmh": 0.1,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1213,23 +1203,23 @@
     "marea_clase": 2,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.5,
-      "prob": 0.44,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.46,
+      "intensidad_mmh": 0.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 0.6,
-      "prob": 0.44,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.52,
+      "intensidad_mmh": 0.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
       "lluvia_mm": 0.5,
-      "prob": 0.42,
-      "intensidad_mmh": 0.0,
+      "prob": 0.52,
+      "intensidad_mmh": 0.6,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1244,23 +1234,23 @@
     "marea_clase": 1,
     "zonas": {
      "norte": {
-      "lluvia_mm": 0.5,
-      "prob": 0.63,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.71,
+      "intensidad_mmh": 0.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 0.6,
-      "prob": 0.65,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 0.4,
+      "prob": 0.71,
+      "intensidad_mmh": 0.5,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
       "lluvia_mm": 0.5,
-      "prob": 0.63,
-      "intensidad_mmh": 0.0,
+      "prob": 0.75,
+      "intensidad_mmh": 0.6,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1275,23 +1265,23 @@
     "marea_clase": 1,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.0,
-      "prob": 0.67,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 1.4,
+      "prob": 0.73,
+      "intensidad_mmh": 0.8,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.1,
+      "lluvia_mm": 1.4,
       "prob": 0.75,
-      "intensidad_mmh": 0.0,
+      "intensidad_mmh": 0.8,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.0,
-      "prob": 0.73,
-      "intensidad_mmh": 0.1,
+      "lluvia_mm": 1.4,
+      "prob": 0.75,
+      "intensidad_mmh": 0.6,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1306,23 +1296,23 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.0,
-      "prob": 0.67,
-      "intensidad_mmh": 0.1,
+      "lluvia_mm": 1.4,
+      "prob": 0.73,
+      "intensidad_mmh": 0.7,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.1,
-      "prob": 0.73,
-      "intensidad_mmh": 0.0,
+      "lluvia_mm": 1.4,
+      "prob": 0.75,
+      "intensidad_mmh": 0.7,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.0,
-      "prob": 0.71,
-      "intensidad_mmh": 0.1,
+      "lluvia_mm": 1.4,
+      "prob": 0.77,
+      "intensidad_mmh": 0.7,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1337,23 +1327,23 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.0,
-      "prob": 0.77,
-      "intensidad_mmh": 0.3,
+      "lluvia_mm": 1.4,
+      "prob": 0.87,
+      "intensidad_mmh": 1.2,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.1,
-      "prob": 0.79,
-      "intensidad_mmh": 2.1,
+      "lluvia_mm": 1.4,
+      "prob": 0.87,
+      "intensidad_mmh": 2.9,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.0,
-      "prob": 0.79,
-      "intensidad_mmh": 2.3,
+      "lluvia_mm": 1.4,
+      "prob": 0.88,
+      "intensidad_mmh": 2.5,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1368,23 +1358,23 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.6,
-      "prob": 0.75,
-      "intensidad_mmh": 1.1,
+      "lluvia_mm": 2.0,
+      "prob": 0.83,
+      "intensidad_mmh": 2.8,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.7,
-      "prob": 0.75,
-      "intensidad_mmh": 3.7,
+      "lluvia_mm": 2.0,
+      "prob": 0.85,
+      "intensidad_mmh": 3.6,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.5,
-      "prob": 0.77,
-      "intensidad_mmh": 4.0,
+      "lluvia_mm": 1.8,
+      "prob": 0.88,
+      "intensidad_mmh": 3.3,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1399,25 +1389,39 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.6,
-      "prob": 0.73,
-      "intensidad_mmh": 2.8,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 2.0,
+      "prob": 0.83,
+      "intensidad_mmh": 2.1,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Pascuales",
+       "Flor de Bastión",
+       "Bastión Popular",
+       "Monte Sinaí",
+       "Los Vergeles / Orquídeas"
+      ]
      },
      "centro": {
-      "lluvia_mm": 1.7,
-      "prob": 0.73,
-      "intensidad_mmh": 3.4,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 2.0,
+      "prob": 0.83,
+      "intensidad_mmh": 3.0,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Suburbio Oeste (calle 29)",
+       "Batallón del Suburbio",
+       "Cristo del Consuelo"
+      ]
      },
      "sur": {
-      "lluvia_mm": 1.5,
-      "prob": 0.77,
-      "intensidad_mmh": 3.6,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 1.8,
+      "prob": 0.87,
+      "intensidad_mmh": 3.0,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Isla Trinitaria",
+       "Guasmo Norte",
+       "Guasmo Central"
+      ]
      }
     }
    },
@@ -1430,16 +1434,22 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.6,
-      "prob": 0.71,
-      "intensidad_mmh": 2.8,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 2.0,
+      "prob": 0.85,
+      "intensidad_mmh": 1.9,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Pascuales",
+       "Flor de Bastión",
+       "Bastión Popular",
+       "Monte Sinaí",
+       "Los Vergeles / Orquídeas"
+      ]
      },
      "centro": {
-      "lluvia_mm": 1.7,
-      "prob": 0.73,
-      "intensidad_mmh": 3.0,
+      "lluvia_mm": 2.0,
+      "prob": 0.85,
+      "intensidad_mmh": 2.7,
       "riesgo": "Moderado",
       "sectores": [
        "Suburbio Oeste (calle 29)",
@@ -1448,12 +1458,15 @@
       ]
      },
      "sur": {
-      "lluvia_mm": 1.5,
-      "prob": 0.77,
-      "intensidad_mmh": 3.1,
+      "lluvia_mm": 1.8,
+      "prob": 0.87,
+      "intensidad_mmh": 2.7,
       "riesgo": "Moderado",
       "sectores": [
-       "Isla Trinitaria"
+       "Isla Trinitaria",
+       "Fertisa",
+       "Guasmo Norte",
+       "Guasmo Central"
       ]
      }
     }
@@ -1467,25 +1480,39 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.69,
-      "intensidad_mmh": 3.3,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 1.8,
+      "prob": 0.85,
+      "intensidad_mmh": 2.3,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Pascuales",
+       "Flor de Bastión",
+       "Bastión Popular",
+       "Monte Sinaí",
+       "Los Vergeles / Orquídeas"
+      ]
      },
      "centro": {
-      "lluvia_mm": 1.4,
-      "prob": 0.69,
-      "intensidad_mmh": 2.7,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 1.5,
+      "prob": 0.85,
+      "intensidad_mmh": 3.1,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Suburbio Oeste (calle 29)",
+       "Batallón del Suburbio",
+       "Cristo del Consuelo"
+      ]
      },
      "sur": {
       "lluvia_mm": 1.4,
-      "prob": 0.71,
-      "intensidad_mmh": 2.7,
-      "riesgo": "Bajo",
-      "sectores": []
+      "prob": 0.87,
+      "intensidad_mmh": 3.1,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Isla Trinitaria",
+       "Guasmo Norte",
+       "Guasmo Central"
+      ]
      }
     }
    },
@@ -1498,23 +1525,29 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.58,
-      "intensidad_mmh": 3.3,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 1.8,
+      "prob": 0.85,
+      "intensidad_mmh": 2.0,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Pascuales",
+       "Flor de Bastión",
+       "Bastión Popular",
+       "Monte Sinaí",
+       "Los Vergeles / Orquídeas"
+      ]
      },
      "centro": {
-      "lluvia_mm": 1.4,
-      "prob": 0.58,
-      "intensidad_mmh": 3.3,
+      "lluvia_mm": 1.5,
+      "prob": 0.83,
+      "intensidad_mmh": 2.9,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
       "lluvia_mm": 1.4,
-      "prob": 0.6,
-      "intensidad_mmh": 3.3,
+      "prob": 0.75,
+      "intensidad_mmh": 2.8,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1529,23 +1562,23 @@
     "marea_clase": 0,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.4,
-      "prob": 0.6,
-      "intensidad_mmh": 1.8,
+      "lluvia_mm": 1.8,
+      "prob": 0.79,
+      "intensidad_mmh": 2.2,
       "riesgo": "Bajo",
       "sectores": []
      },
      "centro": {
-      "lluvia_mm": 1.4,
-      "prob": 0.6,
-      "intensidad_mmh": 2.2,
+      "lluvia_mm": 1.5,
+      "prob": 0.77,
+      "intensidad_mmh": 1.6,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
       "lluvia_mm": 1.4,
-      "prob": 0.6,
-      "intensidad_mmh": 2.2,
+      "prob": 0.77,
+      "intensidad_mmh": 1.5,
       "riesgo": "Bajo",
       "sectores": []
      }
@@ -1560,22 +1593,26 @@
     "marea_clase": 2,
     "zonas": {
      "norte": {
-      "lluvia_mm": 1.5,
-      "prob": 0.54,
-      "intensidad_mmh": 1.8,
-      "riesgo": "Bajo",
-      "sectores": []
+      "lluvia_mm": 2.0,
+      "prob": 0.75,
+      "intensidad_mmh": 2.1,
+      "riesgo": "Moderado",
+      "sectores": [
+       "Mucho Lote",
+       "Samanes / Guayacanes",
+       "Sauces"
+      ]
      },
      "centro": {
-      "lluvia_mm": 1.4,
-      "prob": 0.54,
+      "lluvia_mm": 1.6,
+      "prob": 0.73,
       "intensidad_mmh": 0.4,
       "riesgo": "Bajo",
       "sectores": []
      },
      "sur": {
-      "lluvia_mm": 1.4,
-      "prob": 0.58,
+      "lluvia_mm": 1.5,
+      "prob": 0.77,
       "intensidad_mmh": 0.4,
       "riesgo": "Bajo",
       "sectores": []
@@ -1584,9 +1621,9 @@
    }
   ],
   "resumen": {
-   "norte": "Total del día: 26.5 mm. Lo más fuerte: entre 17:00 y 20:00, con 4.9 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe.",
-   "centro": "Total del día: 26.9 mm. Lo más fuerte: entre 17:00 y 20:00, con 5.1 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 00:00 (moderado), 19:00 (moderado).",
-   "sur": "Total del día: 26.1 mm. Lo más fuerte: entre 17:00 y 20:00, con 4.4 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 00:00–03:00 (alto), 19:00 (moderado)."
+   "norte": "Total del día: 22.7 mm. Lo más fuerte: entre 17:00 y 20:00, con 6.0 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 18:00–22:00 (moderado), 23:00 (moderado).",
+   "centro": "Total del día: 21.2 mm. Lo más fuerte: entre 17:00 y 20:00, con 5.9 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 00:00 (moderado), 18:00–21:00 (moderado).",
+   "sur": "Total del día: 20.6 mm. Lo más fuerte: entre 17:00 y 20:00, con 5.3 mm. Ese momento cae con marea baja o media, lo que ayuda al desagüe. Horas con riesgo de anegamiento: 00:00 (moderado), 18:00–21:00 (moderado)."
   }
  },
  "observado": {
@@ -1595,7 +1632,7 @@
   "publicado": "Thu, 29 Oct 2026 18:34:11 GMT",
   "inicio": "2026-10-28T07:00",
   "fin": "2026-10-29T07:00",
-  "horas_desde_fin": 1464,
+  "horas_desde_fin": 1474,
   "comparable": false,
   "estaciones": [
    {
@@ -1903,19 +1940,19 @@
   },
   "sin_corregir": {
    "norte": [
-    27.8,
-    36.1,
-    27.9
+    7.5,
+    31.0,
+    32.4
    ],
    "centro": [
-    29.2,
-    36.6,
-    25.1
+    8.6,
+    29.0,
+    29.6
    ],
    "sur": [
-    29.5,
-    35.6,
-    25.9
+    8.5,
+    28.0,
+    28.6
    ]
   },
   "historial": [
@@ -1961,7 +1998,7 @@
    "hora": "11:10",
    "altura": 4.36,
    "clase": "normal",
-   "pasada": false
+   "pasada": true
   },
   {
    "tipo": "bajamar",
@@ -2055,35 +2092,35 @@
   "norte": {
    "nombre": "Norte",
    "sectores": "Urdesa, Kennedy, Alborada, Sauces, Samanes, Guayacanes, Mapasingue, Prosperina, Bastión Popular, Flor de Bastión, Pascuales, Monte Sinaí",
-   "antecedente_72h_mm": 49.9,
+   "antecedente_72h_mm": 30.8,
    "dias": [
     {
      "fecha": "2026-12-29",
      "etiqueta": "martes 29 de diciembre",
      "parcial": true,
-     "horas_ventana": 17,
-     "lluvia_mm": 20.3,
-     "categoria": "Lluvia moderada",
+     "horas_ventana": 7,
+     "lluvia_mm": 5.5,
+     "categoria": "Lluvia ligera",
      "rango_modelos": [
-      9.2,
-      29.0
+      0.5,
+      9.0
      ],
      "por_fuente": {
-      "ncep_aigfs025": 29.0,
-      "ens:gfs025": 25.7,
-      "ens:gem_global": 9.2
+      "ncep_aigfs025": 9.0,
+      "ens:gfs025": 8.1,
+      "ens:gem_global": 0.5
      },
      "p10_p50_p90": [
-      0.6,
-      18.4,
-      43.4
+      0.0,
+      3.9,
+      10.8
      ],
      "miembros": 52,
-     "prob_1mm": 0.846,
-     "prob_10mm": 0.654,
-     "prob_25mm": 0.288,
-     "prob_50mm": 0.038,
-     "intensidad_max_mmh": 15.9,
+     "prob_1mm": 0.577,
+     "prob_10mm": 0.115,
+     "prob_25mm": 0.0,
+     "prob_50mm": 0.0,
+     "intensidad_max_mmh": 11.6,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2100,49 +2137,36 @@
       }
      ],
      "pleamar_max_m": 4.75,
-     "riesgo_inundacion": "Muy alto",
-     "puntos_en_riesgo": [
-      "Pascuales",
-      "Flor de Bastión",
-      "Bastión Popular",
-      "Monte Sinaí",
-      "Los Vergeles / Orquídeas",
-      "Mucho Lote",
-      "Samanes / Guayacanes",
-      "Sauces",
-      "Alborada",
-      "Mapasingue",
-      "Prosperina",
-      "Urdesa / Kennedy"
-     ]
+     "riesgo_inundacion": "Bajo",
+     "puntos_en_riesgo": []
     },
     {
      "fecha": "2026-12-30",
      "etiqueta": "miércoles 30 de diciembre",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 26.5,
-     "categoria": "Lluvia fuerte",
+     "lluvia_mm": 22.7,
+     "categoria": "Lluvia moderada",
      "rango_modelos": [
-      21.8,
-      34.7
+      16.1,
+      29.7
      ],
      "por_fuente": {
-      "ncep_aigfs025": 34.7,
-      "ens:gfs025": 25.6,
-      "ens:gem_global": 21.8
+      "ncep_aigfs025": 29.7,
+      "ens:gfs025": 24.6,
+      "ens:gem_global": 16.1
      },
      "p10_p50_p90": [
-      2.1,
-      22.8,
-      38.4
+      7.6,
+      22.0,
+      39.2
      ],
      "miembros": 52,
-     "prob_1mm": 0.904,
-     "prob_10mm": 0.788,
-     "prob_25mm": 0.423,
-     "prob_50mm": 0.058,
-     "intensidad_max_mmh": 4.0,
+     "prob_1mm": 0.923,
+     "prob_10mm": 0.808,
+     "prob_25mm": 0.365,
+     "prob_50mm": 0.038,
+     "intensidad_max_mmh": 18.8,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2173,28 +2197,28 @@
      "etiqueta": "jueves 31 de diciembre",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 20.4,
+     "lluvia_mm": 23.8,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      11.8,
-      41.3
+      20.4,
+      32.8
      ],
      "por_fuente": {
-      "ncep_aigfs025": 41.3,
-      "ens:gfs025": 11.8,
-      "ens:gem_global": 15.1
+      "ncep_aigfs025": 32.8,
+      "ens:gfs025": 21.2,
+      "ens:gem_global": 20.4
      },
      "p10_p50_p90": [
-      0.5,
-      11.2,
-      32.2
+      2.8,
+      15.6,
+      45.0
      ],
      "miembros": 52,
-     "prob_1mm": 0.846,
-     "prob_10mm": 0.519,
-     "prob_25mm": 0.154,
-     "prob_50mm": 0.038,
-     "intensidad_max_mmh": 9.7,
+     "prob_1mm": 0.942,
+     "prob_10mm": 0.731,
+     "prob_25mm": 0.25,
+     "prob_50mm": 0.096,
+     "intensidad_max_mmh": 7.5,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2230,28 +2254,28 @@
      "etiqueta": "viernes 1 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 21.0,
+     "lluvia_mm": 21.5,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      13.4,
-      30.0
+      13.5,
+      35.6
      ],
      "por_fuente": {
-      "ncep_aigfs025": 30.0,
-      "ens:gfs025": 22.7,
-      "ens:gem_global": 13.4
+      "ncep_aigfs025": 35.6,
+      "ens:gfs025": 20.0,
+      "ens:gem_global": 13.5
      },
      "p10_p50_p90": [
-      1.5,
-      14.7,
-      40.1
+      0.2,
+      14.5,
+      36.8
      ],
      "miembros": 52,
-     "prob_1mm": 0.923,
-     "prob_10mm": 0.673,
-     "prob_25mm": 0.288,
-     "prob_50mm": 0.038,
-     "intensidad_max_mmh": 3.9,
+     "prob_1mm": 0.865,
+     "prob_10mm": 0.635,
+     "prob_25mm": 0.231,
+     "prob_50mm": 0.019,
+     "intensidad_max_mmh": 8.1,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2287,28 +2311,28 @@
      "etiqueta": "sábado 2 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 22.5,
+     "lluvia_mm": 24.0,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
       16.4,
-      33.7
+      42.9
      ],
      "por_fuente": {
-      "ncep_aigfs025": 33.7,
-      "ens:gfs025": 21.1,
+      "ncep_aigfs025": 42.9,
+      "ens:gfs025": 19.0,
       "ens:gem_global": 16.4
      },
      "p10_p50_p90": [
-      3.5,
-      15.3,
-      33.8
+      0.8,
+      15.4,
+      40.6
      ],
      "miembros": 52,
-     "prob_1mm": 0.942,
-     "prob_10mm": 0.712,
-     "prob_25mm": 0.173,
-     "prob_50mm": 0.077,
-     "intensidad_max_mmh": 3.3,
+     "prob_1mm": 0.885,
+     "prob_10mm": 0.635,
+     "prob_25mm": 0.269,
+     "prob_50mm": 0.058,
+     "intensidad_max_mmh": 1.1,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2344,28 +2368,28 @@
      "etiqueta": "domingo 3 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 20.8,
+     "lluvia_mm": 17.3,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      17.5,
-      26.0
+      14.3,
+      24.2
      ],
      "por_fuente": {
-      "ncep_aigfs025": 26.0,
-      "ens:gfs025": 17.5,
-      "ens:gem_global": 20.6
+      "ncep_aigfs025": 24.2,
+      "ens:gfs025": 15.7,
+      "ens:gem_global": 14.3
      },
      "p10_p50_p90": [
-      6.6,
-      18.2,
-      31.1
+      1.6,
+      14.7,
+      29.6
      ],
      "miembros": 52,
-     "prob_1mm": 0.962,
-     "prob_10mm": 0.769,
-     "prob_25mm": 0.192,
-     "prob_50mm": 0.019,
-     "intensidad_max_mmh": 2.5,
+     "prob_1mm": 0.904,
+     "prob_10mm": 0.673,
+     "prob_25mm": 0.173,
+     "prob_50mm": 0.0,
+     "intensidad_max_mmh": 2.0,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2401,28 +2425,28 @@
      "etiqueta": "lunes 4 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 22.6,
+     "lluvia_mm": 18.8,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      18.6,
-      26.0
+      12.0,
+      32.0
      ],
      "por_fuente": {
-      "ncep_aigfs025": 26.0,
-      "ens:gfs025": 18.6,
-      "ens:gem_global": 24.4
+      "ncep_aigfs025": 32.0,
+      "ens:gfs025": 16.9,
+      "ens:gem_global": 12.0
      },
      "p10_p50_p90": [
-      1.4,
-      17.5,
-      43.5
+      1.5,
+      11.7,
+      28.7
      ],
      "miembros": 52,
      "prob_1mm": 0.942,
      "prob_10mm": 0.615,
-     "prob_25mm": 0.365,
-     "prob_50mm": 0.096,
-     "intensidad_max_mmh": 5.2,
+     "prob_25mm": 0.154,
+     "prob_50mm": 0.019,
+     "intensidad_max_mmh": 2.3,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2458,28 +2482,28 @@
      "etiqueta": "martes 5 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 18.8,
+     "lluvia_mm": 16.7,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      16.1,
-      23.9
+      10.9,
+      20.5
      ],
      "por_fuente": {
-      "ncep_aigfs025": 23.9,
-      "ens:gfs025": 16.1,
-      "ens:gem_global": 18.1
+      "ncep_aigfs025": 20.5,
+      "ens:gfs025": 19.9,
+      "ens:gem_global": 10.9
      },
      "p10_p50_p90": [
-      0.3,
-      10.9,
-      35.3
+      0.1,
+      13.3,
+      34.2
      ],
      "miembros": 52,
-     "prob_1mm": 0.846,
-     "prob_10mm": 0.538,
-     "prob_25mm": 0.231,
+     "prob_1mm": 0.769,
+     "prob_10mm": 0.577,
+     "prob_25mm": 0.212,
      "prob_50mm": 0.038,
-     "intensidad_max_mmh": 2.3,
+     "intensidad_max_mmh": 3.1,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2515,35 +2539,35 @@
   "centro": {
    "nombre": "Centro",
    "sectores": "Centro histórico, Las Peñas, Malecón, Barrio Garay, Suburbio Oeste, Cristo del Consuelo, Batallón del Suburbio",
-   "antecedente_72h_mm": 47.3,
+   "antecedente_72h_mm": 30.3,
    "dias": [
     {
      "fecha": "2026-12-29",
      "etiqueta": "martes 29 de diciembre",
      "parcial": true,
-     "horas_ventana": 17,
-     "lluvia_mm": 21.4,
-     "categoria": "Lluvia moderada",
+     "horas_ventana": 7,
+     "lluvia_mm": 6.3,
+     "categoria": "Lluvia ligera",
      "rango_modelos": [
-      9.2,
-      33.9
+      0.5,
+      11.2
      ],
      "por_fuente": {
-      "ncep_aigfs025": 33.9,
-      "ens:gfs025": 25.3,
-      "ens:gem_global": 9.2
+      "ncep_aigfs025": 11.2,
+      "ens:gfs025": 8.8,
+      "ens:gem_global": 0.5
      },
      "p10_p50_p90": [
-      0.6,
-      19.8,
-      43.2
+      0.0,
+      5.0,
+      12.3
      ],
      "miembros": 52,
-     "prob_1mm": 0.846,
-     "prob_10mm": 0.692,
-     "prob_25mm": 0.231,
-     "prob_50mm": 0.038,
-     "intensidad_max_mmh": 14.0,
+     "prob_1mm": 0.558,
+     "prob_10mm": 0.192,
+     "prob_25mm": 0.0,
+     "prob_50mm": 0.0,
+     "intensidad_max_mmh": 11.6,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2560,10 +2584,8 @@
       }
      ],
      "pleamar_max_m": 4.75,
-     "riesgo_inundacion": "Alto",
+     "riesgo_inundacion": "Moderado",
      "puntos_en_riesgo": [
-      "Av. Quito y Av. Machala",
-      "Barrio Garay",
       "Suburbio Oeste (calle 29)",
       "Batallón del Suburbio",
       "Cristo del Consuelo",
@@ -2575,28 +2597,28 @@
      "etiqueta": "miércoles 30 de diciembre",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 26.9,
-     "categoria": "Lluvia fuerte",
+     "lluvia_mm": 21.2,
+     "categoria": "Lluvia moderada",
      "rango_modelos": [
-      21.8,
-      37.5
+      16.1,
+      26.9
      ],
      "por_fuente": {
-      "ncep_aigfs025": 37.5,
-      "ens:gfs025": 24.8,
-      "ens:gem_global": 21.8
+      "ncep_aigfs025": 26.9,
+      "ens:gfs025": 22.6,
+      "ens:gem_global": 16.1
      },
      "p10_p50_p90": [
-      2.0,
-      19.3,
-      42.1
+      7.6,
+      20.5,
+      35.4
      ],
      "miembros": 52,
-     "prob_1mm": 0.904,
-     "prob_10mm": 0.808,
-     "prob_25mm": 0.404,
-     "prob_50mm": 0.058,
-     "intensidad_max_mmh": 4.1,
+     "prob_1mm": 0.923,
+     "prob_10mm": 0.75,
+     "prob_25mm": 0.308,
+     "prob_50mm": 0.038,
+     "intensidad_max_mmh": 15.0,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2623,28 +2645,28 @@
      "etiqueta": "jueves 31 de diciembre",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 18.4,
+     "lluvia_mm": 21.7,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      10.0,
-      35.8
+      18.9,
+      27.8
      ],
      "por_fuente": {
-      "ncep_aigfs025": 35.8,
-      "ens:gfs025": 10.0,
-      "ens:gem_global": 15.1
+      "ncep_aigfs025": 27.8,
+      "ens:gfs025": 18.9,
+      "ens:gem_global": 20.4
      },
      "p10_p50_p90": [
-      0.8,
-      8.8,
-      27.1
+      3.0,
+      16.2,
+      36.6
      ],
      "miembros": 52,
-     "prob_1mm": 0.865,
-     "prob_10mm": 0.462,
-     "prob_25mm": 0.115,
+     "prob_1mm": 0.923,
+     "prob_10mm": 0.712,
+     "prob_25mm": 0.269,
      "prob_50mm": 0.038,
-     "intensidad_max_mmh": 6.0,
+     "intensidad_max_mmh": 5.8,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2676,28 +2698,28 @@
      "etiqueta": "viernes 1 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 20.3,
+     "lluvia_mm": 20.4,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      13.4,
-      27.9
+      13.5,
+      32.4
      ],
      "por_fuente": {
-      "ncep_aigfs025": 27.9,
-      "ens:gfs025": 22.2,
-      "ens:gem_global": 13.4
+      "ncep_aigfs025": 32.4,
+      "ens:gfs025": 19.2,
+      "ens:gem_global": 13.5
      },
      "p10_p50_p90": [
-      1.2,
-      16.1,
-      38.0
+      0.2,
+      14.5,
+      30.4
      ],
      "miembros": 52,
-     "prob_1mm": 0.923,
-     "prob_10mm": 0.692,
-     "prob_25mm": 0.269,
+     "prob_1mm": 0.865,
+     "prob_10mm": 0.635,
+     "prob_25mm": 0.25,
      "prob_50mm": 0.019,
-     "intensidad_max_mmh": 2.9,
+     "intensidad_max_mmh": 4.1,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2729,28 +2751,28 @@
      "etiqueta": "sábado 2 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 22.0,
+     "lluvia_mm": 23.1,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      16.4,
-      33.8
+      16.3,
+      43.4
      ],
      "por_fuente": {
-      "ncep_aigfs025": 33.8,
-      "ens:gfs025": 19.7,
+      "ncep_aigfs025": 43.4,
+      "ens:gfs025": 16.3,
       "ens:gem_global": 16.4
      },
      "p10_p50_p90": [
-      2.4,
-      14.1,
-      34.3
+      0.7,
+      13.1,
+      31.7
      ],
      "miembros": 52,
-     "prob_1mm": 0.942,
-     "prob_10mm": 0.692,
-     "prob_25mm": 0.173,
-     "prob_50mm": 0.096,
-     "intensidad_max_mmh": 1.8,
+     "prob_1mm": 0.846,
+     "prob_10mm": 0.596,
+     "prob_25mm": 0.192,
+     "prob_50mm": 0.038,
+     "intensidad_max_mmh": 1.5,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2782,28 +2804,28 @@
      "etiqueta": "domingo 3 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 21.1,
+     "lluvia_mm": 17.0,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      17.3,
-      27.8
+      14.3,
+      24.8
      ],
      "por_fuente": {
-      "ncep_aigfs025": 27.8,
-      "ens:gfs025": 17.3,
-      "ens:gem_global": 20.6
+      "ncep_aigfs025": 24.8,
+      "ens:gfs025": 14.6,
+      "ens:gem_global": 14.3
      },
      "p10_p50_p90": [
-      5.3,
-      17.2,
-      30.9
+      1.6,
+      14.8,
+      28.4
      ],
      "miembros": 52,
-     "prob_1mm": 0.962,
-     "prob_10mm": 0.788,
-     "prob_25mm": 0.192,
-     "prob_50mm": 0.038,
-     "intensidad_max_mmh": 2.9,
+     "prob_1mm": 0.904,
+     "prob_10mm": 0.654,
+     "prob_25mm": 0.154,
+     "prob_50mm": 0.0,
+     "intensidad_max_mmh": 2.2,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2835,28 +2857,28 @@
      "etiqueta": "lunes 4 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 22.2,
+     "lluvia_mm": 18.1,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      17.2,
-      26.2
+      12.0,
+      31.5
      ],
      "por_fuente": {
-      "ncep_aigfs025": 26.2,
-      "ens:gfs025": 17.2,
-      "ens:gem_global": 24.4
+      "ncep_aigfs025": 31.5,
+      "ens:gfs025": 15.4,
+      "ens:gem_global": 12.0
      },
      "p10_p50_p90": [
-      1.4,
-      14.3,
-      49.0
+      1.3,
+      11.4,
+      25.8
      ],
      "miembros": 52,
-     "prob_1mm": 0.942,
-     "prob_10mm": 0.615,
-     "prob_25mm": 0.385,
-     "prob_50mm": 0.096,
-     "intensidad_max_mmh": 5.2,
+     "prob_1mm": 0.923,
+     "prob_10mm": 0.558,
+     "prob_25mm": 0.154,
+     "prob_50mm": 0.019,
+     "intensidad_max_mmh": 4.0,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2888,28 +2910,28 @@
      "etiqueta": "martes 5 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 18.3,
+     "lluvia_mm": 16.3,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      14.8,
-      23.6
+      10.9,
+      20.0
      ],
      "por_fuente": {
-      "ncep_aigfs025": 23.6,
-      "ens:gfs025": 14.8,
-      "ens:gem_global": 18.1
+      "ncep_aigfs025": 20.0,
+      "ens:gfs025": 19.2,
+      "ens:gem_global": 10.9
      },
      "p10_p50_p90": [
-      0.2,
-      9.7,
-      35.2
+      0.1,
+      12.7,
+      30.4
      ],
      "miembros": 52,
-     "prob_1mm": 0.827,
-     "prob_10mm": 0.481,
-     "prob_25mm": 0.231,
-     "prob_50mm": 0.019,
-     "intensidad_max_mmh": 2.2,
+     "prob_1mm": 0.769,
+     "prob_10mm": 0.558,
+     "prob_25mm": 0.173,
+     "prob_50mm": 0.038,
+     "intensidad_max_mmh": 1.6,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2941,35 +2963,35 @@
   "sur": {
    "nombre": "Sur",
    "sectores": "Centenario, Cuba, La Pradera, La Floresta, Los Esteros, Guasmo, Fertisa, Isla Trinitaria, Unión de Bananeros, Puerto Marítimo",
-   "antecedente_72h_mm": 47.3,
+   "antecedente_72h_mm": 30.3,
    "dias": [
     {
      "fecha": "2026-12-29",
      "etiqueta": "martes 29 de diciembre",
      "parcial": true,
-     "horas_ventana": 17,
-     "lluvia_mm": 21.7,
-     "categoria": "Lluvia moderada",
+     "horas_ventana": 7,
+     "lluvia_mm": 6.2,
+     "categoria": "Lluvia ligera",
      "rango_modelos": [
-      9.9,
-      33.9
+      0.3,
+      11.2
      ],
      "por_fuente": {
-      "ncep_aigfs025": 33.9,
-      "ens:gfs025": 25.3,
-      "ens:gem_global": 9.9
+      "ncep_aigfs025": 11.2,
+      "ens:gfs025": 8.8,
+      "ens:gem_global": 0.3
      },
      "p10_p50_p90": [
-      2.5,
-      19.9,
-      43.3
+      0.0,
+      5.0,
+      12.3
      ],
      "miembros": 52,
-     "prob_1mm": 0.904,
-     "prob_10mm": 0.673,
-     "prob_25mm": 0.212,
-     "prob_50mm": 0.038,
-     "intensidad_max_mmh": 7.2,
+     "prob_1mm": 0.558,
+     "prob_10mm": 0.192,
+     "prob_25mm": 0.0,
+     "prob_50mm": 0.0,
+     "intensidad_max_mmh": 5.7,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -2986,10 +3008,8 @@
       }
      ],
      "pleamar_max_m": 4.75,
-     "riesgo_inundacion": "Alto",
+     "riesgo_inundacion": "Moderado",
      "puntos_en_riesgo": [
-      "Barrio Centenario",
-      "La Pradera",
       "Los Esteros",
       "Isla Trinitaria",
       "La Floresta",
@@ -3005,28 +3025,28 @@
      "etiqueta": "miércoles 30 de diciembre",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 26.1,
-     "categoria": "Lluvia fuerte",
+     "lluvia_mm": 20.6,
+     "categoria": "Lluvia moderada",
      "rango_modelos": [
-      19.7,
-      37.5
+      14.3,
+      26.9
      ],
      "por_fuente": {
-      "ncep_aigfs025": 37.5,
-      "ens:gfs025": 24.8,
-      "ens:gem_global": 19.7
+      "ncep_aigfs025": 26.9,
+      "ens:gfs025": 22.6,
+      "ens:gem_global": 14.3
      },
      "p10_p50_p90": [
-      6.2,
-      19.3,
-      42.2
+      5.6,
+      19.5,
+      33.0
      ],
      "miembros": 52,
-     "prob_1mm": 0.904,
-     "prob_10mm": 0.788,
-     "prob_25mm": 0.385,
-     "prob_50mm": 0.058,
-     "intensidad_max_mmh": 4.0,
+     "prob_1mm": 0.923,
+     "prob_10mm": 0.75,
+     "prob_25mm": 0.269,
+     "prob_50mm": 0.038,
+     "intensidad_max_mmh": 5.6,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -3057,28 +3077,28 @@
      "etiqueta": "jueves 31 de diciembre",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 19.0,
+     "lluvia_mm": 20.9,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      10.0,
-      35.8
+      18.3,
+      27.8
      ],
      "por_fuente": {
-      "ncep_aigfs025": 35.8,
-      "ens:gfs025": 10.0,
-      "ens:gem_global": 16.8
+      "ncep_aigfs025": 27.8,
+      "ens:gfs025": 18.9,
+      "ens:gem_global": 18.3
      },
      "p10_p50_p90": [
-      0.7,
-      9.7,
-      24.3
+      2.9,
+      15.0,
+      37.4
      ],
      "miembros": 52,
-     "prob_1mm": 0.846,
-     "prob_10mm": 0.481,
-     "prob_25mm": 0.096,
-     "prob_50mm": 0.038,
-     "intensidad_max_mmh": 5.7,
+     "prob_1mm": 0.923,
+     "prob_10mm": 0.712,
+     "prob_25mm": 0.269,
+     "prob_50mm": 0.019,
+     "intensidad_max_mmh": 5.2,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -3118,24 +3138,24 @@
      "categoria": "Lluvia moderada",
      "rango_modelos": [
       13.4,
-      27.9
+      32.4
      ],
      "por_fuente": {
-      "ncep_aigfs025": 27.9,
-      "ens:gfs025": 22.2,
+      "ncep_aigfs025": 32.4,
+      "ens:gfs025": 19.2,
       "ens:gem_global": 13.4
      },
      "p10_p50_p90": [
-      2.3,
-      15.5,
-      36.6
+      2.7,
+      14.1,
+      30.1
      ],
      "miembros": 52,
-     "prob_1mm": 0.942,
-     "prob_10mm": 0.673,
-     "prob_25mm": 0.269,
+     "prob_1mm": 0.923,
+     "prob_10mm": 0.577,
+     "prob_25mm": 0.212,
      "prob_50mm": 0.019,
-     "intensidad_max_mmh": 4.2,
+     "intensidad_max_mmh": 3.8,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -3171,27 +3191,27 @@
      "etiqueta": "sábado 2 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 21.6,
+     "lluvia_mm": 22.0,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      15.3,
-      33.8
+      13.5,
+      43.4
      ],
      "por_fuente": {
-      "ncep_aigfs025": 33.8,
-      "ens:gfs025": 19.7,
-      "ens:gem_global": 15.3
+      "ncep_aigfs025": 43.4,
+      "ens:gfs025": 16.3,
+      "ens:gem_global": 13.5
      },
      "p10_p50_p90": [
-      2.7,
-      14.6,
-      34.2
+      1.0,
+      11.0,
+      30.9
      ],
      "miembros": 52,
-     "prob_1mm": 0.942,
-     "prob_10mm": 0.692,
-     "prob_25mm": 0.173,
-     "prob_50mm": 0.077,
+     "prob_1mm": 0.904,
+     "prob_10mm": 0.538,
+     "prob_25mm": 0.154,
+     "prob_50mm": 0.038,
      "intensidad_max_mmh": 1.6,
      "horas_lluvia_gfs": null,
      "aguaje": false,
@@ -3228,28 +3248,28 @@
      "etiqueta": "domingo 3 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 21.1,
+     "lluvia_mm": 17.2,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      17.3,
-      27.8
+      14.6,
+      24.8
      ],
      "por_fuente": {
-      "ncep_aigfs025": 27.8,
-      "ens:gfs025": 17.3,
-      "ens:gem_global": 20.5
+      "ncep_aigfs025": 24.8,
+      "ens:gfs025": 14.6,
+      "ens:gem_global": 14.7
      },
      "p10_p50_p90": [
-      4.8,
-      17.2,
-      30.5
+      4.5,
+      13.6,
+      23.5
      ],
      "miembros": 52,
      "prob_1mm": 0.962,
-     "prob_10mm": 0.769,
-     "prob_25mm": 0.231,
-     "prob_50mm": 0.038,
-     "intensidad_max_mmh": 2.8,
+     "prob_10mm": 0.654,
+     "prob_25mm": 0.096,
+     "prob_50mm": 0.0,
+     "intensidad_max_mmh": 2.3,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -3285,28 +3305,28 @@
      "etiqueta": "lunes 4 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 23.7,
+     "lluvia_mm": 19.6,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      17.2,
-      28.6
+      15.4,
+      31.5
      ],
      "por_fuente": {
-      "ncep_aigfs025": 26.2,
-      "ens:gfs025": 17.2,
-      "ens:gem_global": 28.6
+      "ncep_aigfs025": 31.5,
+      "ens:gfs025": 15.4,
+      "ens:gem_global": 15.9
      },
      "p10_p50_p90": [
-      1.6,
-      15.5,
-      49.4
+      2.5,
+      13.7,
+      26.4
      ],
      "miembros": 52,
-     "prob_1mm": 0.923,
-     "prob_10mm": 0.635,
-     "prob_25mm": 0.385,
-     "prob_50mm": 0.096,
-     "intensidad_max_mmh": 4.9,
+     "prob_1mm": 0.962,
+     "prob_10mm": 0.596,
+     "prob_25mm": 0.173,
+     "prob_50mm": 0.038,
+     "intensidad_max_mmh": 3.9,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -3342,28 +3362,28 @@
      "etiqueta": "martes 5 de enero",
      "parcial": false,
      "horas_ventana": 24,
-     "lluvia_mm": 16.7,
+     "lluvia_mm": 15.3,
      "categoria": "Lluvia moderada",
      "rango_modelos": [
-      14.0,
-      23.6
+      8.4,
+      20.0
      ],
      "por_fuente": {
-      "ncep_aigfs025": 23.6,
-      "ens:gfs025": 14.8,
-      "ens:gem_global": 14.0
+      "ncep_aigfs025": 20.0,
+      "ens:gfs025": 19.2,
+      "ens:gem_global": 8.4
      },
      "p10_p50_p90": [
-      0.4,
-      8.7,
-      31.4
+      0.1,
+      11.3,
+      30.4
      ],
      "miembros": 52,
-     "prob_1mm": 0.846,
-     "prob_10mm": 0.423,
-     "prob_25mm": 0.231,
-     "prob_50mm": 0.019,
-     "intensidad_max_mmh": 1.6,
+     "prob_1mm": 0.769,
+     "prob_10mm": 0.519,
+     "prob_25mm": 0.154,
+     "prob_50mm": 0.038,
+     "intensidad_max_mmh": 1.5,
      "horas_lluvia_gfs": null,
      "aguaje": false,
      "fase_lunar": "",
@@ -3389,9 +3409,7 @@
       "La Floresta",
       "Fertisa",
       "Guasmo Norte",
-      "Guasmo Central",
-      "Guasmo Sur",
-      "Unión de Bananeros"
+      "Guasmo Central"
      ]
     }
    ]
@@ -3408,71 +3426,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.5,
-     "intensidad_mmh": 15.0,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "20:00"
+     "lluvia_mm": 4.9,
+     "intensidad_mmh": 1.6,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 3/3",
+     "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.8,
-     "intensidad_mmh": 2.6,
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 7.2,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "18:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 20.6,
-     "intensidad_mmh": 8.2,
+     "lluvia_mm": 23.5,
+     "intensidad_mmh": 7.5,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.6,
-     "intensidad_mmh": 2.7,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 2.1,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
+     "lluvia_mm": 21.5,
      "intensidad_mmh": 2.2,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 23.6,
+     "intensidad_mmh": 0.7,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "02:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.8,
+     "intensidad_mmh": 1.4,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 3.8,
+     "lluvia_mm": 18.7,
+     "intensidad_mmh": 1.8,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 0.7,
+     "lluvia_mm": 16.6,
+     "intensidad_mmh": 2.8,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Flor de Bastión",
@@ -3484,71 +3502,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.5,
-     "intensidad_mmh": 15.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 3/3",
-     "hora_critica": "20:00"
+     "lluvia_mm": 4.9,
+     "intensidad_mmh": 2.0,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 3/3",
+     "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.8,
-     "intensidad_mmh": 2.4,
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 6.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
+     "hora_critica": "18:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 20.6,
-     "intensidad_mmh": 8.1,
+     "lluvia_mm": 23.5,
+     "intensidad_mmh": 7.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
+     "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.6,
+     "lluvia_mm": 21.5,
      "intensidad_mmh": 2.4,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 1.4,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.1,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 23.6,
+     "intensidad_mmh": 0.7,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.8,
+     "intensidad_mmh": 1.4,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 3.8,
+     "lluvia_mm": 18.7,
+     "intensidad_mmh": 1.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.6,
+     "intensidad_mmh": 2.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "nivel_mapa": "Moderado",
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Bastión Popular",
@@ -3560,71 +3578,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.5,
-     "intensidad_mmh": 15.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 3/3",
-     "hora_critica": "20:00"
+     "lluvia_mm": 4.9,
+     "intensidad_mmh": 1.9,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 3/3",
+     "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.8,
-     "intensidad_mmh": 2.5,
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 6.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
+     "hora_critica": "18:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 20.6,
-     "intensidad_mmh": 8.1,
+     "lluvia_mm": 23.5,
+     "intensidad_mmh": 7.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
+     "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.6,
-     "intensidad_mmh": 2.5,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 1.5,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.2,
+     "lluvia_mm": 21.5,
+     "intensidad_mmh": 2.3,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 23.6,
+     "intensidad_mmh": 0.7,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.8,
+     "intensidad_mmh": 1.4,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 3.8,
+     "lluvia_mm": 18.7,
+     "intensidad_mmh": 1.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.6,
+     "intensidad_mmh": 2.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "nivel_mapa": "Moderado",
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Monte Sinaí",
@@ -3636,71 +3654,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.6,
-     "intensidad_mmh": 13.5,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
+     "lluvia_mm": 4.9,
+     "intensidad_mmh": 1.7,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 3/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.7,
-     "intensidad_mmh": 2.2,
+     "lluvia_mm": 21.5,
+     "intensidad_mmh": 4.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
+     "hora_critica": "18:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 20.5,
-     "intensidad_mmh": 7.9,
+     "lluvia_mm": 23.3,
+     "intensidad_mmh": 7.3,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
+     "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.5,
-     "intensidad_mmh": 2.0,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 0.8,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.1,
+     "lluvia_mm": 21.4,
+     "intensidad_mmh": 5.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 23.5,
+     "intensidad_mmh": 0.7,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.8,
+     "intensidad_mmh": 1.4,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 3.8,
+     "lluvia_mm": 18.7,
+     "intensidad_mmh": 1.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.7,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.5,
+     "intensidad_mmh": 2.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Moderado",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Los Vergeles / Orquídeas",
@@ -3712,71 +3730,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.5,
-     "intensidad_mmh": 15.3,
-     "nivel": "Muy alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "20:00"
+     "lluvia_mm": 4.9,
+     "intensidad_mmh": 1.9,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 3/3",
+     "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.8,
-     "intensidad_mmh": 2.5,
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 6.6,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "18:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 20.6,
-     "intensidad_mmh": 8.1,
+     "lluvia_mm": 23.5,
+     "intensidad_mmh": 7.5,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.6,
-     "intensidad_mmh": 2.5,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 1.5,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.2,
+     "lluvia_mm": 21.5,
+     "intensidad_mmh": 2.3,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 23.6,
+     "intensidad_mmh": 0.7,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "02:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.8,
+     "intensidad_mmh": 1.4,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.2,
-     "intensidad_mmh": 3.8,
+     "lluvia_mm": 18.7,
+     "intensidad_mmh": 1.7,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.6,
+     "intensidad_mmh": 2.8,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Muy alto",
-   "fecha_peor": "2026-12-29"
+   "nivel_mapa": "Alto",
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Mucho Lote",
@@ -3788,71 +3806,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 15.0,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "lluvia_mm": 4.9,
+     "intensidad_mmh": 1.8,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 25.0,
-     "intensidad_mmh": 2.6,
+     "lluvia_mm": 21.8,
+     "intensidad_mmh": 7.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 20.7,
-     "intensidad_mmh": 8.2,
+     "lluvia_mm": 23.6,
+     "intensidad_mmh": 7.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.7,
-     "intensidad_mmh": 2.7,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 22.3,
-     "intensidad_mmh": 2.1,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
+     "lluvia_mm": 21.5,
      "intensidad_mmh": 2.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 23.7,
+     "intensidad_mmh": 0.7,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "hora_critica": "02:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.9,
+     "intensidad_mmh": 1.4,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.3,
-     "intensidad_mmh": 3.8,
+     "lluvia_mm": 18.8,
+     "intensidad_mmh": 1.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.6,
+     "intensidad_mmh": 2.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "nivel_mapa": "Moderado",
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Samanes / Guayacanes",
@@ -3864,71 +3882,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 15.7,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "lluvia_mm": 4.9,
+     "intensidad_mmh": 2.5,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 25.0,
-     "intensidad_mmh": 2.4,
+     "lluvia_mm": 21.8,
+     "intensidad_mmh": 6.0,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 20.7,
-     "intensidad_mmh": 8.0,
+     "lluvia_mm": 23.6,
+     "intensidad_mmh": 7.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.7,
-     "intensidad_mmh": 2.3,
+     "lluvia_mm": 21.5,
+     "intensidad_mmh": 2.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 22.3,
-     "intensidad_mmh": 1.0,
+     "lluvia_mm": 23.7,
+     "intensidad_mmh": 0.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "02:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.1,
+     "lluvia_mm": 16.9,
+     "intensidad_mmh": 1.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.3,
-     "intensidad_mmh": 3.9,
+     "lluvia_mm": 18.8,
+     "intensidad_mmh": 1.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 0.9,
+     "lluvia_mm": 16.6,
+     "intensidad_mmh": 2.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "nivel_mapa": "Moderado",
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Sauces",
@@ -3940,31 +3958,31 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 20.8,
-     "intensidad_mmh": 15.7,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "lluvia_mm": 5.5,
+     "intensidad_mmh": 4.7,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 27.0,
-     "intensidad_mmh": 2.6,
+     "lluvia_mm": 23.3,
+     "intensidad_mmh": 7.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 20.8,
-     "intensidad_mmh": 8.3,
+     "lluvia_mm": 24.4,
+     "intensidad_mmh": 7.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 21.3,
+     "lluvia_mm": 21.7,
      "intensidad_mmh": 2.3,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
@@ -3972,39 +3990,39 @@
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 22.7,
-     "intensidad_mmh": 1.0,
+     "lluvia_mm": 24.4,
+     "intensidad_mmh": 0.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": "03:00"
+     "hora_critica": "02:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 21.0,
-     "intensidad_mmh": 2.2,
+     "lluvia_mm": 17.5,
+     "intensidad_mmh": 1.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.9,
-     "intensidad_mmh": 4.2,
+     "lluvia_mm": 19.0,
+     "intensidad_mmh": 1.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.9,
-     "intensidad_mmh": 1.2,
+     "lluvia_mm": 16.8,
+     "intensidad_mmh": 2.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "nivel_mapa": "Moderado",
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Alborada",
@@ -4016,71 +4034,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.7,
-     "intensidad_mmh": 15.9,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "lluvia_mm": 5.2,
+     "intensidad_mmh": 2.3,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.5,
-     "intensidad_mmh": 2.3,
+     "lluvia_mm": 21.0,
+     "intensidad_mmh": 5.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 19.5,
-     "intensidad_mmh": 8.0,
+     "lluvia_mm": 22.3,
+     "intensidad_mmh": 7.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.0,
-     "intensidad_mmh": 2.2,
+     "lluvia_mm": 20.9,
+     "intensidad_mmh": 2.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 21.8,
+     "lluvia_mm": 22.8,
      "intensidad_mmh": 0.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "02:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.1,
+     "lluvia_mm": 16.5,
+     "intensidad_mmh": 1.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.8,
-     "intensidad_mmh": 3.9,
+     "lluvia_mm": 18.3,
+     "intensidad_mmh": 1.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.4,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.3,
+     "intensidad_mmh": 2.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "nivel_mapa": "Moderado",
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Mapasingue",
@@ -4092,39 +4110,39 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.9,
-     "intensidad_mmh": 15.9,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 2/3 + suelo saturado",
+     "lluvia_mm": 5.6,
+     "intensidad_mmh": 2.3,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.1,
-     "intensidad_mmh": 2.3,
+     "lluvia_mm": 20.3,
+     "intensidad_mmh": 5.6,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.4,
-     "intensidad_mmh": 8.0,
+     "lluvia_mm": 21.1,
+     "intensidad_mmh": 7.4,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.4,
-     "intensidad_mmh": 2.2,
+     "lluvia_mm": 20.3,
+     "intensidad_mmh": 2.5,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 21.3,
+     "lluvia_mm": 21.9,
      "intensidad_mmh": 0.7,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
@@ -4132,30 +4150,30 @@
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.1,
+     "lluvia_mm": 16.2,
+     "intensidad_mmh": 1.4,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.3,
-     "intensidad_mmh": 3.9,
+     "lluvia_mm": 17.9,
+     "intensidad_mmh": 1.6,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.0,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 2.7,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
+   "nivel_mapa": "Bajo",
    "fecha_peor": "2026-12-29"
   },
   {
@@ -4168,39 +4186,39 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 15.9,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 2/3 + suelo saturado",
+     "lluvia_mm": 5.4,
+     "intensidad_mmh": 2.3,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.3,
-     "intensidad_mmh": 2.3,
+     "lluvia_mm": 20.6,
+     "intensidad_mmh": 5.6,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.8,
-     "intensidad_mmh": 8.0,
+     "lluvia_mm": 21.5,
+     "intensidad_mmh": 7.4,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.7,
-     "intensidad_mmh": 2.2,
+     "lluvia_mm": 20.5,
+     "intensidad_mmh": 2.5,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 21.5,
+     "lluvia_mm": 22.2,
      "intensidad_mmh": 0.7,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
@@ -4208,30 +4226,30 @@
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.1,
+     "lluvia_mm": 16.3,
+     "intensidad_mmh": 1.4,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.5,
-     "intensidad_mmh": 3.9,
+     "lluvia_mm": 18.1,
+     "intensidad_mmh": 1.6,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.2,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.2,
+     "intensidad_mmh": 2.7,
      "nivel": "Bajo",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
+   "nivel_mapa": "Bajo",
    "fecha_peor": "2026-12-29"
   },
   {
@@ -4244,39 +4262,39 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 19.0,
-     "intensidad_mmh": 15.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 2/4, susceptibilidad 1/3 + marea alta, suelo saturado",
+     "lluvia_mm": 5.7,
+     "intensidad_mmh": 2.3,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 1/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.0,
-     "intensidad_mmh": 2.4,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 5.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.1,
-     "intensidad_mmh": 7.8,
+     "lluvia_mm": 20.7,
+     "intensidad_mmh": 7.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.3,
-     "intensidad_mmh": 2.2,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 2.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 21.2,
+     "lluvia_mm": 21.6,
      "intensidad_mmh": 0.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
@@ -4284,31 +4302,31 @@
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.3,
-     "intensidad_mmh": 2.1,
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 1.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 4.0,
+     "lluvia_mm": 17.8,
+     "intensidad_mmh": 1.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 17.9,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.0,
+     "intensidad_mmh": 2.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "nivel_mapa": "Moderado",
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Av. Quito y Av. Machala",
@@ -4320,71 +4338,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 20.4,
-     "intensidad_mmh": 10.8,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "lluvia_mm": 6.1,
+     "intensidad_mmh": 4.2,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 25.7,
-     "intensidad_mmh": 4.0,
+     "lluvia_mm": 20.8,
+     "intensidad_mmh": 8.3,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.2,
-     "intensidad_mmh": 5.5,
+     "lluvia_mm": 21.3,
+     "intensidad_mmh": 4.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.9,
-     "intensidad_mmh": 2.6,
+     "lluvia_mm": 20.3,
+     "intensidad_mmh": 3.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 21.7,
+     "lluvia_mm": 22.5,
      "intensidad_mmh": 1.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "03:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.8,
-     "intensidad_mmh": 2.7,
+     "lluvia_mm": 16.7,
+     "intensidad_mmh": 2.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.8,
-     "intensidad_mmh": 5.0,
+     "lluvia_mm": 18.0,
+     "intensidad_mmh": 3.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.1,
-     "intensidad_mmh": 1.1,
+     "lluvia_mm": 16.2,
+     "intensidad_mmh": 1.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Moderado",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Barrio Garay",
@@ -4396,71 +4414,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 19.0,
-     "intensidad_mmh": 10.4,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "lluvia_mm": 5.7,
+     "intensidad_mmh": 2.3,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.0,
-     "intensidad_mmh": 4.0,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 6.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.1,
-     "intensidad_mmh": 6.1,
+     "lluvia_mm": 20.7,
+     "intensidad_mmh": 4.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.3,
-     "intensidad_mmh": 2.5,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 4.0,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 1.3,
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 1.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.3,
-     "intensidad_mmh": 2.8,
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 2.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 5.1,
+     "lluvia_mm": 17.8,
+     "intensidad_mmh": 3.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 17.9,
-     "intensidad_mmh": 0.8,
+     "lluvia_mm": 16.0,
+     "intensidad_mmh": 1.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Moderado",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Suburbio Oeste (calle 29)",
@@ -4472,71 +4490,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 19.0,
-     "intensidad_mmh": 10.1,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "19:00"
+     "lluvia_mm": 5.7,
+     "intensidad_mmh": 2.3,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
+     "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.0,
-     "intensidad_mmh": 4.1,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 6.6,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.1,
-     "intensidad_mmh": 6.0,
+     "lluvia_mm": 20.7,
+     "intensidad_mmh": 4.3,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.3,
-     "intensidad_mmh": 2.5,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 1.3,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.3,
-     "intensidad_mmh": 2.9,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 4.1,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 1.5,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 2.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 5.2,
+     "lluvia_mm": 17.8,
+     "intensidad_mmh": 4.0,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 17.9,
-     "intensidad_mmh": 0.9,
+     "lluvia_mm": 16.0,
+     "intensidad_mmh": 1.6,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Batallón del Suburbio",
@@ -4548,71 +4566,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 19.0,
-     "intensidad_mmh": 9.7,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "19:00"
+     "lluvia_mm": 5.7,
+     "intensidad_mmh": 2.2,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
+     "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.0,
-     "intensidad_mmh": 4.1,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 6.5,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.1,
-     "intensidad_mmh": 6.0,
+     "lluvia_mm": 20.7,
+     "intensidad_mmh": 4.3,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.3,
-     "intensidad_mmh": 2.6,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 1.3,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.3,
-     "intensidad_mmh": 2.9,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 4.0,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 1.5,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 2.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 5.2,
+     "lluvia_mm": 17.8,
+     "intensidad_mmh": 4.0,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 17.9,
-     "intensidad_mmh": 1.0,
+     "lluvia_mm": 16.0,
+     "intensidad_mmh": 1.6,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Cristo del Consuelo",
@@ -4624,71 +4642,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 19.0,
-     "intensidad_mmh": 9.3,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "lluvia_mm": 5.7,
+     "intensidad_mmh": 2.1,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
      "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.0,
-     "intensidad_mmh": 4.1,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 6.4,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.1,
-     "intensidad_mmh": 5.9,
+     "lluvia_mm": 20.7,
+     "intensidad_mmh": 4.2,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.3,
-     "intensidad_mmh": 2.6,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 1.2,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.3,
-     "intensidad_mmh": 2.8,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 4.0,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 1.5,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 2.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 5.1,
+     "lluvia_mm": 17.8,
+     "intensidad_mmh": 3.9,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 17.9,
-     "intensidad_mmh": 1.1,
+     "lluvia_mm": 16.0,
+     "intensidad_mmh": 1.6,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Malecón / calle Panamá",
@@ -4700,64 +4718,64 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 22.8,
-     "intensidad_mmh": 13.0,
+     "lluvia_mm": 6.6,
+     "intensidad_mmh": 7.2,
      "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
-     "hora_critica": "22:00"
+     "motivo": "pleamar de 4.82 m en orilla baja",
+     "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 28.5,
-     "intensidad_mmh": 3.6,
+     "lluvia_mm": 21.9,
+     "intensidad_mmh": 10.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.5,
-     "intensidad_mmh": 5.7,
+     "lluvia_mm": 22.3,
+     "intensidad_mmh": 5.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.9,
-     "intensidad_mmh": 2.7,
+     "lluvia_mm": 20.5,
+     "intensidad_mmh": 2.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 22.4,
-     "intensidad_mmh": 1.5,
+     "lluvia_mm": 24.0,
+     "intensidad_mmh": 1.1,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
-     "hora_critica": "03:00"
+     "hora_critica": "02:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 21.7,
-     "intensidad_mmh": 2.5,
+     "lluvia_mm": 17.6,
+     "intensidad_mmh": 2.1,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.7,
-     "intensidad_mmh": 4.6,
+     "lluvia_mm": 18.3,
+     "intensidad_mmh": 2.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.5,
-     "intensidad_mmh": 1.6,
+     "lluvia_mm": 16.5,
+     "intensidad_mmh": 1.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 1/3 + marea alta, suelo saturado",
      "hora_critica": null
@@ -4776,71 +4794,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 21.3,
-     "intensidad_mmh": 9.5,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "lluvia_mm": 6.3,
+     "intensidad_mmh": 4.3,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 26.8,
-     "intensidad_mmh": 3.9,
+     "lluvia_mm": 21.2,
+     "intensidad_mmh": 7.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.4,
-     "intensidad_mmh": 5.1,
+     "lluvia_mm": 21.7,
+     "intensidad_mmh": 4.7,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.3,
-     "intensidad_mmh": 2.9,
+     "lluvia_mm": 20.4,
+     "intensidad_mmh": 3.1,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 22.0,
+     "lluvia_mm": 23.1,
      "intensidad_mmh": 1.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "02:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 21.1,
-     "intensidad_mmh": 2.6,
+     "lluvia_mm": 17.0,
+     "intensidad_mmh": 2.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.1,
-     "intensidad_mmh": 4.6,
+     "lluvia_mm": 18.1,
+     "intensidad_mmh": 3.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.2,
-     "intensidad_mmh": 1.4,
+     "lluvia_mm": 16.3,
+     "intensidad_mmh": 1.3,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Moderado",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "La Pradera",
@@ -4852,71 +4870,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 20.8,
-     "intensidad_mmh": 7.8,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "lluvia_mm": 6.1,
+     "intensidad_mmh": 3.0,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 2/3",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 26.2,
-     "intensidad_mmh": 3.9,
+     "lluvia_mm": 20.9,
+     "intensidad_mmh": 6.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.3,
-     "intensidad_mmh": 5.2,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-01",
-     "lluvia_mm": 20.1,
-     "intensidad_mmh": 3.0,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 21.8,
-     "intensidad_mmh": 1.3,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.9,
-     "intensidad_mmh": 2.7,
-     "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-04",
-     "lluvia_mm": 21.9,
+     "lluvia_mm": 21.4,
      "intensidad_mmh": 4.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
+     "fecha": "2027-01-01",
+     "lluvia_mm": 20.3,
+     "intensidad_mmh": 3.2,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 22.7,
+     "intensidad_mmh": 1.4,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "hora_critica": "03:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.8,
+     "intensidad_mmh": 2.2,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-04",
+     "lluvia_mm": 18.0,
+     "intensidad_mmh": 3.6,
+     "nivel": "Moderado",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-05",
-     "lluvia_mm": 18.2,
-     "intensidad_mmh": 1.5,
+     "lluvia_mm": 16.2,
+     "intensidad_mmh": 1.3,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Moderado",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "Los Esteros",
@@ -4928,64 +4946,64 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 19.3,
-     "intensidad_mmh": 8.1,
+     "lluvia_mm": 5.8,
+     "intensidad_mmh": 2.1,
      "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
      "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.5,
-     "intensidad_mmh": 4.0,
+     "lluvia_mm": 20.3,
+     "intensidad_mmh": 6.0,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.1,
-     "intensidad_mmh": 5.7,
+     "lluvia_mm": 20.9,
+     "intensidad_mmh": 4.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.4,
-     "intensidad_mmh": 2.8,
+     "lluvia_mm": 20.2,
+     "intensidad_mmh": 3.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 21.3,
-     "intensidad_mmh": 1.2,
+     "lluvia_mm": 21.8,
+     "intensidad_mmh": 1.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": "04:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.4,
-     "intensidad_mmh": 2.8,
+     "lluvia_mm": 16.2,
+     "intensidad_mmh": 2.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.3,
-     "intensidad_mmh": 4.9,
+     "lluvia_mm": 17.8,
+     "intensidad_mmh": 3.9,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 17.9,
-     "intensidad_mmh": 1.4,
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 1.5,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
@@ -5004,71 +5022,71 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 19.0,
-     "intensidad_mmh": 7.3,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "lluvia_mm": 5.7,
+     "intensidad_mmh": 1.6,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
      "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 24.0,
-     "intensidad_mmh": 4.0,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2026-12-31",
-     "lluvia_mm": 18.1,
+     "lluvia_mm": 20.1,
      "intensidad_mmh": 5.7,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
+     "fecha": "2026-12-31",
+     "lluvia_mm": 20.7,
+     "intensidad_mmh": 4.1,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "00:00"
+    },
+    {
      "fecha": "2027-01-01",
-     "lluvia_mm": 19.3,
-     "intensidad_mmh": 2.8,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 1.1,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.3,
-     "intensidad_mmh": 2.8,
+     "lluvia_mm": 20.1,
+     "intensidad_mmh": 3.8,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "19:00"
     },
     {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 21.6,
+     "intensidad_mmh": 1.6,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 2.3,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
      "fecha": "2027-01-04",
-     "lluvia_mm": 21.2,
-     "intensidad_mmh": 5.0,
+     "lluvia_mm": 17.8,
+     "intensidad_mmh": 3.9,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 17.9,
-     "intensidad_mmh": 1.6,
+     "lluvia_mm": 16.0,
+     "intensidad_mmh": 1.5,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     }
    ],
    "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
   },
   {
    "nombre": "La Floresta",
@@ -5080,64 +5098,64 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 21.9,
-     "intensidad_mmh": 6.8,
+     "lluvia_mm": 6.4,
+     "intensidad_mmh": 3.2,
      "nivel": "Moderado",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": "22:00"
+     "motivo": "pleamar de 4.82 m en orilla baja",
+     "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 27.2,
-     "intensidad_mmh": 3.9,
+     "lluvia_mm": 21.3,
+     "intensidad_mmh": 5.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.6,
-     "intensidad_mmh": 4.8,
+     "lluvia_mm": 21.7,
+     "intensidad_mmh": 4.6,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2027-01-01",
-     "lluvia_mm": 20.5,
-     "intensidad_mmh": 3.4,
+     "lluvia_mm": 20.4,
+     "intensidad_mmh": 2.8,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 22.0,
-     "intensidad_mmh": 1.3,
+     "lluvia_mm": 23.1,
+     "intensidad_mmh": 1.4,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
-     "hora_critica": "03:00"
+     "hora_critica": "02:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 21.3,
-     "intensidad_mmh": 2.6,
+     "lluvia_mm": 17.3,
+     "intensidad_mmh": 2.2,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 22.8,
-     "intensidad_mmh": 4.1,
+     "lluvia_mm": 18.6,
+     "intensidad_mmh": 3.3,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
-     "lluvia_mm": 17.9,
-     "intensidad_mmh": 1.5,
+     "lluvia_mm": 16.1,
+     "intensidad_mmh": 1.3,
      "nivel": "Moderado",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 2/3 + marea alta, suelo saturado",
      "hora_critica": null
@@ -5156,328 +5174,24 @@
    "dias": [
     {
      "fecha": "2026-12-29",
-     "lluvia_mm": 19.2,
-     "intensidad_mmh": 7.2,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "lluvia_mm": 5.6,
+     "intensidad_mmh": 1.5,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
      "hora_critica": "23:00"
     },
     {
      "fecha": "2026-12-30",
-     "lluvia_mm": 23.3,
-     "intensidad_mmh": 4.0,
+     "lluvia_mm": 19.5,
+     "intensidad_mmh": 5.6,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
     },
     {
      "fecha": "2026-12-31",
-     "lluvia_mm": 18.7,
-     "intensidad_mmh": 5.7,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2027-01-01",
-     "lluvia_mm": 19.3,
-     "intensidad_mmh": 2.8,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 20.8,
-     "intensidad_mmh": 1.1,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "04:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 20.2,
-     "intensidad_mmh": 2.8,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-04",
-     "lluvia_mm": 22.7,
-     "intensidad_mmh": 4.9,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-05",
-     "lluvia_mm": 16.4,
-     "intensidad_mmh": 1.6,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    }
-   ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
-  },
-  {
-   "nombre": "Guasmo Norte",
-   "zona": "sur",
-   "lon": -79.881,
-   "lat": -2.252,
-   "sus": 3,
-   "marea": 2,
-   "dias": [
-    {
-     "fecha": "2026-12-29",
-     "lluvia_mm": 22.6,
-     "intensidad_mmh": 6.7,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "22:00"
-    },
-    {
-     "fecha": "2026-12-30",
-     "lluvia_mm": 27.6,
-     "intensidad_mmh": 3.9,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2026-12-31",
-     "lluvia_mm": 18.9,
-     "intensidad_mmh": 4.6,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2027-01-01",
-     "lluvia_mm": 20.7,
-     "intensidad_mmh": 3.5,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 22.1,
-     "intensidad_mmh": 1.3,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "03:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 21.5,
-     "intensidad_mmh": 2.5,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "19:00"
-    },
-    {
-     "fecha": "2027-01-04",
-     "lluvia_mm": 23.5,
-     "intensidad_mmh": 3.9,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    },
-    {
-     "fecha": "2027-01-05",
-     "lluvia_mm": 17.5,
-     "intensidad_mmh": 1.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    }
-   ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
-  },
-  {
-   "nombre": "Guasmo Central",
-   "zona": "sur",
-   "lon": -79.878,
-   "lat": -2.266,
-   "sus": 3,
-   "marea": 2,
-   "dias": [
-    {
-     "fecha": "2026-12-29",
-     "lluvia_mm": 23.3,
-     "intensidad_mmh": 6.7,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "22:00"
-    },
-    {
-     "fecha": "2026-12-30",
-     "lluvia_mm": 27.7,
-     "intensidad_mmh": 3.9,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2026-12-31",
-     "lluvia_mm": 19.4,
-     "intensidad_mmh": 4.5,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2027-01-01",
-     "lluvia_mm": 21.0,
-     "intensidad_mmh": 3.6,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "22:00"
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 21.9,
-     "intensidad_mmh": 1.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "01:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 21.7,
-     "intensidad_mmh": 2.5,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "20:00"
-    },
-    {
-     "fecha": "2027-01-04",
-     "lluvia_mm": 24.8,
-     "intensidad_mmh": 3.7,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "07:00"
-    },
-    {
-     "fecha": "2027-01-05",
-     "lluvia_mm": 16.5,
-     "intensidad_mmh": 1.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    }
-   ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
-  },
-  {
-   "nombre": "Guasmo Sur",
-   "zona": "sur",
-   "lon": -79.876,
-   "lat": -2.281,
-   "sus": 3,
-   "marea": 2,
-   "dias": [
-    {
-     "fecha": "2026-12-29",
-     "lluvia_mm": 23.9,
-     "intensidad_mmh": 6.6,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "22:00"
-    },
-    {
-     "fecha": "2026-12-30",
-     "lluvia_mm": 27.5,
-     "intensidad_mmh": 3.8,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2026-12-31",
-     "lluvia_mm": 19.9,
-     "intensidad_mmh": 4.3,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2027-01-01",
-     "lluvia_mm": 21.1,
-     "intensidad_mmh": 3.6,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "22:00"
-    },
-    {
-     "fecha": "2027-01-02",
-     "lluvia_mm": 21.8,
-     "intensidad_mmh": 1.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "01:00"
-    },
-    {
-     "fecha": "2027-01-03",
-     "lluvia_mm": 21.8,
-     "intensidad_mmh": 2.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "21:00"
-    },
-    {
-     "fecha": "2027-01-04",
-     "lluvia_mm": 26.1,
-     "intensidad_mmh": 3.6,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "06:00"
-    },
-    {
-     "fecha": "2027-01-05",
-     "lluvia_mm": 15.5,
-     "intensidad_mmh": 1.4,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
-    }
-   ],
-   "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
-  },
-  {
-   "nombre": "Unión de Bananeros",
-   "zona": "sur",
-   "lon": -79.89,
-   "lat": -2.286,
-   "sus": 3,
-   "marea": 2,
-   "dias": [
-    {
-     "fecha": "2026-12-29",
-     "lluvia_mm": 21.3,
-     "intensidad_mmh": 7.0,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "23:00"
-    },
-    {
-     "fecha": "2026-12-30",
-     "lluvia_mm": 24.6,
-     "intensidad_mmh": 3.9,
-     "nivel": "Alto",
-     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "00:00"
-    },
-    {
-     "fecha": "2026-12-31",
-     "lluvia_mm": 19.6,
-     "intensidad_mmh": 5.1,
+     "lluvia_mm": 20.0,
+     "intensidad_mmh": 4.1,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": "00:00"
@@ -5485,34 +5199,34 @@
     {
      "fecha": "2027-01-01",
      "lluvia_mm": 20.1,
-     "intensidad_mmh": 3.1,
+     "intensidad_mmh": 3.8,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": null
+     "hora_critica": "19:00"
     },
     {
      "fecha": "2027-01-02",
-     "lluvia_mm": 21.0,
-     "intensidad_mmh": 1.2,
+     "lluvia_mm": 20.6,
+     "intensidad_mmh": 1.6,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "03:00"
+     "hora_critica": "01:00"
     },
     {
      "fecha": "2027-01-03",
-     "lluvia_mm": 20.9,
-     "intensidad_mmh": 2.7,
+     "lluvia_mm": 16.2,
+     "intensidad_mmh": 2.3,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
      "hora_critica": null
     },
     {
      "fecha": "2027-01-04",
-     "lluvia_mm": 25.1,
-     "intensidad_mmh": 4.4,
+     "lluvia_mm": 19.2,
+     "intensidad_mmh": 3.9,
      "nivel": "Alto",
      "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
-     "hora_critica": "06:00"
+     "hora_critica": null
     },
     {
      "fecha": "2027-01-05",
@@ -5524,7 +5238,311 @@
     }
    ],
    "nivel_mapa": "Alto",
-   "fecha_peor": "2026-12-29"
+   "fecha_peor": "2026-12-30"
+  },
+  {
+   "nombre": "Guasmo Norte",
+   "zona": "sur",
+   "lon": -79.881,
+   "lat": -2.252,
+   "sus": 3,
+   "marea": 2,
+   "dias": [
+    {
+     "fecha": "2026-12-29",
+     "lluvia_mm": 6.5,
+     "intensidad_mmh": 3.5,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
+     "hora_critica": "23:00"
+    },
+    {
+     "fecha": "2026-12-30",
+     "lluvia_mm": 21.3,
+     "intensidad_mmh": 5.6,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2026-12-31",
+     "lluvia_mm": 21.7,
+     "intensidad_mmh": 4.6,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "01:00"
+    },
+    {
+     "fecha": "2027-01-01",
+     "lluvia_mm": 20.4,
+     "intensidad_mmh": 2.6,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "19:00"
+    },
+    {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 23.1,
+     "intensidad_mmh": 1.3,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "01:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 17.6,
+     "intensidad_mmh": 2.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-04",
+     "lluvia_mm": 19.2,
+     "intensidad_mmh": 3.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-05",
+     "lluvia_mm": 15.8,
+     "intensidad_mmh": 1.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    }
+   ],
+   "nivel_mapa": "Alto",
+   "fecha_peor": "2026-12-30"
+  },
+  {
+   "nombre": "Guasmo Central",
+   "zona": "sur",
+   "lon": -79.878,
+   "lat": -2.266,
+   "sus": 3,
+   "marea": 2,
+   "dias": [
+    {
+     "fecha": "2026-12-29",
+     "lluvia_mm": 6.6,
+     "intensidad_mmh": 3.8,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
+     "hora_critica": "23:00"
+    },
+    {
+     "fecha": "2026-12-30",
+     "lluvia_mm": 21.1,
+     "intensidad_mmh": 5.6,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2026-12-31",
+     "lluvia_mm": 21.3,
+     "intensidad_mmh": 4.7,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2027-01-01",
+     "lluvia_mm": 20.5,
+     "intensidad_mmh": 2.4,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "19:00"
+    },
+    {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 22.7,
+     "intensidad_mmh": 1.3,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "01:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 17.9,
+     "intensidad_mmh": 2.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-04",
+     "lluvia_mm": 20.3,
+     "intensidad_mmh": 3.1,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-05",
+     "lluvia_mm": 15.2,
+     "intensidad_mmh": 1.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    }
+   ],
+   "nivel_mapa": "Alto",
+   "fecha_peor": "2026-12-30"
+  },
+  {
+   "nombre": "Guasmo Sur",
+   "zona": "sur",
+   "lon": -79.876,
+   "lat": -2.281,
+   "sus": 3,
+   "marea": 2,
+   "dias": [
+    {
+     "fecha": "2026-12-29",
+     "lluvia_mm": 6.6,
+     "intensidad_mmh": 4.0,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
+     "hora_critica": "23:00"
+    },
+    {
+     "fecha": "2026-12-30",
+     "lluvia_mm": 20.8,
+     "intensidad_mmh": 5.6,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2026-12-31",
+     "lluvia_mm": 21.0,
+     "intensidad_mmh": 4.8,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2027-01-01",
+     "lluvia_mm": 20.5,
+     "intensidad_mmh": 2.3,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "20:00"
+    },
+    {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 22.2,
+     "intensidad_mmh": 1.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "01:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 18.2,
+     "intensidad_mmh": 2.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-04",
+     "lluvia_mm": 21.4,
+     "intensidad_mmh": 3.0,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-05",
+     "lluvia_mm": 14.6,
+     "intensidad_mmh": 1.2,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 3/3",
+     "hora_critica": null
+    }
+   ],
+   "nivel_mapa": "Alto",
+   "fecha_peor": "2026-12-30"
+  },
+  {
+   "nombre": "Unión de Bananeros",
+   "zona": "sur",
+   "lon": -79.89,
+   "lat": -2.286,
+   "sus": 3,
+   "marea": 2,
+   "dias": [
+    {
+     "fecha": "2026-12-29",
+     "lluvia_mm": 6.0,
+     "intensidad_mmh": 2.6,
+     "nivel": "Moderado",
+     "motivo": "pleamar de 4.82 m en orilla baja",
+     "hora_critica": "23:00"
+    },
+    {
+     "fecha": "2026-12-30",
+     "lluvia_mm": 19.6,
+     "intensidad_mmh": 5.6,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2026-12-31",
+     "lluvia_mm": 19.9,
+     "intensidad_mmh": 4.4,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "00:00"
+    },
+    {
+     "fecha": "2027-01-01",
+     "lluvia_mm": 20.2,
+     "intensidad_mmh": 3.2,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "20:00"
+    },
+    {
+     "fecha": "2027-01-02",
+     "lluvia_mm": 20.6,
+     "intensidad_mmh": 1.4,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": "01:00"
+    },
+    {
+     "fecha": "2027-01-03",
+     "lluvia_mm": 17.1,
+     "intensidad_mmh": 2.3,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-04",
+     "lluvia_mm": 21.0,
+     "intensidad_mmh": 3.5,
+     "nivel": "Alto",
+     "motivo": "lluvia del día nivel 1/4, susceptibilidad 3/3 + marea alta, suelo saturado",
+     "hora_critica": null
+    },
+    {
+     "fecha": "2027-01-05",
+     "lluvia_mm": 14.3,
+     "intensidad_mmh": 1.4,
+     "nivel": "Bajo",
+     "motivo": "lluvia del día nivel 0/4, susceptibilidad 3/3",
+     "hora_critica": null
+    }
+   ],
+   "nivel_mapa": "Alto",
+   "fecha_peor": "2026-12-30"
   }
  ],
  "enso": {
@@ -5592,7 +5610,7 @@
    "centro": "NOAA/NCEP (EE. UU.)",
    "peso": 0.0,
    "ok": true,
-   "corrida": "29/12 06 UTC"
+   "corrida": "29/12 12 UTC"
   },
   {
    "id": "ncep_aigfs025",
@@ -5600,7 +5618,7 @@
    "centro": "NOAA/NCEP (EE. UU.)",
    "peso": 1.0,
    "ok": true,
-   "corrida": "29/12 00 UTC"
+   "corrida": "29/12 18 UTC"
   },
   {
    "id": "gem_global",
@@ -5616,7 +5634,7 @@
    "centro": "NOAA/NCEP (EE. UU.)",
    "peso": 1.5,
    "ok": true,
-   "corrida": "29/12 06 UTC"
+   "corrida": "29/12 12 UTC"
   },
   {
    "id": "ens:gem_global",
@@ -5624,7 +5642,7 @@
    "centro": "Environment and Climate Change Canada",
    "peso": 1.5,
    "ok": true,
-   "corrida": "29/12 00 UTC"
+   "corrida": "29/12 12 UTC"
   },
   {
    "id": "cpc",
